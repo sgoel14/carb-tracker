@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <title>Carb Tracker</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --bg: #0f1117;
+      --card: #1a1d27;
+      --border: #2a2d3a;
+      --primary: #4f8cff;
+      --primary-dark: #3a6fd8;
+      --success: #34d399;
+      --warning: #fbbf24;
+      --danger: #f87171;
+      --text: #e8eaed;
+      --text-dim: #8b8fa3;
+      --text-bright: #ffffff;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      padding-bottom: 80px;
+    }
+
+    .header {
+      background: var(--card);
+      border-bottom: 1px solid var(--border);
+      padding: 16px 20px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .header h1 {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--text-bright);
+    }
+
+    .header .subtitle {
+      font-size: 12px;
+      color: var(--text-dim);
+      margin-top: 2px;
+    }
+
+    .daily-summary {
+      background: linear-gradient(135deg, #1e3a5f 0%, #1a2744 100%);
+      margin: 16px;
+      padding: 20px;
+      border-radius: 16px;
+      border: 1px solid var(--border);
+    }
+
+    .daily-summary .date {
+      font-size: 13px;
+      color: var(--text-dim);
+      margin-bottom: 8px;
+    }
+
+    .daily-summary .total {
+      font-size: 42px;
+      font-weight: 800;
+      color: var(--text-bright);
+      line-height: 1;
+    }
+
+    .daily-summary .unit {
+      font-size: 16px;
+      color: var(--text-dim);
+      font-weight: 400;
+    }
+
+    .daily-summary .meals-count {
+      font-size: 13px;
+      color: var(--primary);
+      margin-top: 8px;
+    }
+
+    .actions {
+      display: flex;
+      gap: 12px;
+      padding: 0 16px;
+      margin-bottom: 16px;
+    }
+
+    .btn {
+      flex: 1;
+      padding: 14px;
+      border: none;
+      border-radius: 12px;
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: transform 0.1s, opacity 0.2s;
+    }
+
+    .btn:active { transform: scale(0.97); }
+
+    .btn-primary {
+      background: var(--primary);
+      color: white;
+    }
+
+    .btn-secondary {
+      background: var(--card);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .btn-danger {
+      background: transparent;
+      color: var(--danger);
+      border: 1px solid var(--danger);
+      padding: 8px 16px;
+      font-size: 13px;
+    }
+
+    .btn-small {
+      padding: 8px 14px;
+      font-size: 13px;
+      flex: none;
+    }
+
+    .section-title {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-dim);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      padding: 0 16px;
+      margin-bottom: 10px;
+    }
+
+    .meal-card {
+      background: var(--card);
+      margin: 0 16px 12px;
+      padding: 16px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+
+    .meal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+
+    .meal-time {
+      font-size: 13px;
+      color: var(--text-dim);
+    }
+
+    .meal-carbs {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .meal-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 8px 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .meal-item:first-child { border-top: none; }
+
+    .meal-item .food-name {
+      font-size: 14px;
+      color: var(--text);
+    }
+
+    .meal-item .food-detail {
+      font-size: 12px;
+      color: var(--text-dim);
+    }
+
+    .meal-item .food-carbs {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-bright);
+      white-space: nowrap;
+    }
+
+    .meal-actions {
+      display: flex;
+      justify-content: flex-end;
+      margin-top: 8px;
+      padding-top: 8px;
+      border-top: 1px solid var(--border);
+    }
+
+    /* Modal */
+    .modal-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.7);
+      z-index: 200;
+      align-items: flex-end;
+      justify-content: center;
+    }
+
+    .modal-overlay.active { display: flex; }
+
+    .modal {
+      background: var(--card);
+      width: 100%;
+      max-width: 500px;
+      max-height: 90vh;
+      border-radius: 20px 20px 0 0;
+      overflow-y: auto;
+      padding: 24px 20px;
+      animation: slideUp 0.3s ease;
+    }
+
+    @keyframes slideUp {
+      from { transform: translateY(100%); }
+      to { transform: translateY(0); }
+    }
+
+    .modal-handle {
+      width: 40px;
+      height: 4px;
+      background: var(--border);
+      border-radius: 2px;
+      margin: 0 auto 20px;
+    }
+
+    .modal h2 {
+      font-size: 20px;
+      font-weight: 700;
+      margin-bottom: 16px;
+      color: var(--text-bright);
+    }
+
+    /* Camera / Upload */
+    .capture-area {
+      border: 2px dashed var(--border);
+      border-radius: 12px;
+      padding: 24px;
+      text-align: center;
+      margin-bottom: 16px;
+      cursor: pointer;
+      transition: border-color 0.2s;
+    }
+
+    .capture-area:hover { border-color: var(--primary); }
+
+    .capture-area .icon { font-size: 40px; margin-bottom: 8px; }
+    .capture-area p { color: var(--text-dim); font-size: 14px; }
+
+    .preview-img {
+      width: 100%;
+      max-height: 250px;
+      object-fit: cover;
+      border-radius: 12px;
+      margin-bottom: 16px;
+      display: none;
+    }
+
+    .loading {
+      display: none;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .loading.active { display: block; }
+
+    .spinner {
+      width: 40px;
+      height: 40px;
+      border: 3px solid var(--border);
+      border-top: 3px solid var(--primary);
+      border-radius: 50%;
+      animation: spin 1s linear infinite;
+      margin: 0 auto 12px;
+    }
+
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    /* Results */
+    .result-item {
+      background: var(--bg);
+      border-radius: 12px;
+      padding: 14px;
+      margin-bottom: 12px;
+      border: 1px solid var(--border);
+    }
+
+    .result-item .food-identified {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text-bright);
+      margin-bottom: 4px;
+    }
+
+    .result-item .match-info {
+      font-size: 12px;
+      color: var(--text-dim);
+      margin-bottom: 10px;
+    }
+
+    .weight-input-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .weight-input-row label {
+      font-size: 13px;
+      color: var(--text-dim);
+      white-space: nowrap;
+    }
+
+    .weight-input-row input {
+      flex: 1;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 12px;
+      color: var(--text);
+      font-size: 14px;
+      max-width: 100px;
+    }
+
+    .weight-input-row input:focus {
+      outline: none;
+      border-color: var(--primary);
+    }
+
+    .weight-input-row .calc-carbs {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--success);
+    }
+
+    .result-item select {
+      width: 100%;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 12px;
+      color: var(--text);
+      font-size: 13px;
+      margin-bottom: 8px;
+    }
+
+    /* Search modal */
+    .search-input {
+      width: 100%;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 16px;
+      color: var(--text);
+      font-size: 15px;
+      margin-bottom: 12px;
+    }
+
+    .search-input:focus {
+      outline: none;
+      border-color: var(--primary);
+    }
+
+    .search-results {
+      max-height: 50vh;
+      overflow-y: auto;
+    }
+
+    .search-item {
+      padding: 12px;
+      border-bottom: 1px solid var(--border);
+      cursor: pointer;
+      transition: background 0.15s;
+    }
+
+    .search-item:active { background: var(--bg); }
+
+    .search-item .name { font-size: 14px; color: var(--text); }
+    .search-item .detail { font-size: 12px; color: var(--text-dim); margin-top: 2px; }
+
+    .empty-state {
+      text-align: center;
+      padding: 40px 20px;
+      color: var(--text-dim);
+    }
+
+    .empty-state .icon { font-size: 48px; margin-bottom: 12px; }
+    .empty-state p { font-size: 14px; }
+
+    #results-area { display: none; }
+
+    .confirm-btn {
+      width: 100%;
+      padding: 16px;
+      background: var(--success);
+      color: #0f1117;
+      border: none;
+      border-radius: 12px;
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+      margin-top: 8px;
+    }
+
+    .confirm-btn:active { opacity: 0.8; }
+
+    input[type="file"] { display: none; }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>Carb Tracker</h1>
+    <div class="subtitle">Track your daily carbohydrate intake</div>
+  </div>
+
+  <div class="daily-summary">
+    <div class="date" id="today-date"></div>
+    <div class="total" id="daily-total">0 <span class="unit">g carbs</span></div>
+    <div class="meals-count" id="meals-count">No meals logged yet</div>
+  </div>
+
+  <div class="actions">
+    <button class="btn btn-primary" onclick="openCameraModal()">
+      <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M23 19a2 2 0 01-2 2H3a2 2 0 01-2-2V8a2 2 0 012-2h4l2-3h6l2 3h4a2 2 0 012 2z"/><circle cx="12" cy="13" r="4"/></svg>
+      Scan Food
+    </button>
+    <button class="btn btn-secondary" onclick="openSearchModal()">
+      <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+      Search
+    </button>
+  </div>
+
+  <div id="meals-section">
+    <div class="section-title">Today's Meals</div>
+    <div id="meals-list">
+      <div class="empty-state">
+        <div class="icon">&#127858;</div>
+        <p>Take a photo or search for food to start tracking</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Camera Modal -->
+  <div class="modal-overlay" id="camera-modal">
+    <div class="modal">
+      <div class="modal-handle"></div>
+      <h2>Scan Food</h2>
+
+      <div class="capture-area" id="capture-area" onclick="document.getElementById('file-input').click()">
+        <div class="icon">&#128247;</div>
+        <p>Tap to take a photo or choose from gallery</p>
+      </div>
+      <input type="file" id="file-input" accept="image/*" capture="environment" onchange="handleImageSelected(event)">
+      <img class="preview-img" id="preview-img">
+
+      <div class="loading" id="loading">
+        <div class="spinner"></div>
+        <p>Analyzing your food...</p>
+      </div>
+
+      <div id="results-area"></div>
+    </div>
+  </div>
+
+  <!-- Search Modal -->
+  <div class="modal-overlay" id="search-modal">
+    <div class="modal">
+      <div class="modal-handle"></div>
+      <h2>Search Food</h2>
+      <input type="text" class="search-input" id="search-input" placeholder="Type to search foods..." oninput="handleSearch(event)">
+      <div class="search-results" id="search-results"></div>
+    </div>
+  </div>
+
+  <!-- Manual Add Modal (after selecting from search) -->
+  <div class="modal-overlay" id="manual-modal">
+    <div class="modal">
+      <div class="modal-handle"></div>
+      <h2>Add Food</h2>
+      <div id="manual-food-info"></div>
+    </div>
+  </div>
+
+  <script>
+    let allFoods = [];
+    let todayMeals = [];
+
+    // Load food database
+    fetch('/api/foods')
+      .then(r => r.json())
+      .then(data => { allFoods = data; });
+
+    // Load today's meals from localStorage
+    function getTodayKey() {
+      return 'meals_' + new Date().toISOString().split('T')[0];
+    }
+
+    function loadMeals() {
+      const saved = localStorage.getItem(getTodayKey());
+      todayMeals = saved ? JSON.parse(saved) : [];
+      renderMeals();
+    }
+
+    function saveMeals() {
+      localStorage.setItem(getTodayKey(), JSON.stringify(todayMeals));
+      renderMeals();
+    }
+
+    function renderMeals() {
+      const totalCarbs = todayMeals.reduce((sum, m) =>
+        sum + m.items.reduce((s, i) => s + (i.carbs || 0), 0), 0);
+
+      document.getElementById('daily-total').innerHTML =
+        `${totalCarbs} <span class="unit">g carbs</span>`;
+
+      const count = todayMeals.length;
+      document.getElementById('meals-count').textContent =
+        count === 0 ? 'No meals logged yet' :
+        `${count} meal${count > 1 ? 's' : ''} logged today`;
+
+      const now = new Date();
+      document.getElementById('today-date').textContent =
+        now.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' });
+
+      const list = document.getElementById('meals-list');
+      if (todayMeals.length === 0) {
+        list.innerHTML = `<div class="empty-state">
+          <div class="icon">&#127858;</div>
+          <p>Take a photo or search for food to start tracking</p>
+        </div>`;
+        return;
+      }
+
+      list.innerHTML = todayMeals.map((meal, mi) => {
+        const mealCarbs = meal.items.reduce((s, i) => s + (i.carbs || 0), 0);
+        return `<div class="meal-card">
+          <div class="meal-header">
+            <span class="meal-time">${meal.time}</span>
+            <span class="meal-carbs">${mealCarbs}g</span>
+          </div>
+          ${meal.items.map(item => `
+            <div class="meal-item">
+              <div>
+                <div class="food-name">${item.name}</div>
+                <div class="food-detail">${item.weight}g</div>
+              </div>
+              <div class="food-carbs">${item.carbs}g</div>
+            </div>
+          `).join('')}
+          <div class="meal-actions">
+            <button class="btn btn-danger btn-small" onclick="deleteMeal(${mi})">Delete</button>
+          </div>
+        </div>`;
+      }).join('');
+    }
+
+    function deleteMeal(index) {
+      todayMeals.splice(index, 1);
+      saveMeals();
+    }
+
+    // Modal controls
+    function openCameraModal() {
+      document.getElementById('camera-modal').classList.add('active');
+      document.getElementById('preview-img').style.display = 'none';
+      document.getElementById('capture-area').style.display = 'block';
+      document.getElementById('loading').classList.remove('active');
+      document.getElementById('results-area').style.display = 'none';
+      document.getElementById('results-area').innerHTML = '';
+      document.getElementById('file-input').value = '';
+    }
+
+    function openSearchModal() {
+      document.getElementById('search-modal').classList.add('active');
+      document.getElementById('search-input').value = '';
+      document.getElementById('search-results').innerHTML = '';
+      setTimeout(() => document.getElementById('search-input').focus(), 300);
+    }
+
+    function closeAllModals() {
+      document.querySelectorAll('.modal-overlay').forEach(m => m.classList.remove('active'));
+    }
+
+    document.querySelectorAll('.modal-overlay').forEach(overlay => {
+      overlay.addEventListener('click', (e) => {
+        if (e.target === overlay) closeAllModals();
+      });
+    });
+
+    // Camera / Image handling
+    let currentImageBase64 = null;
+
+    function handleImageSelected(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        currentImageBase64 = e.target.result;
+        document.getElementById('preview-img').src = currentImageBase64;
+        document.getElementById('preview-img').style.display = 'block';
+        document.getElementById('capture-area').style.display = 'none';
+        analyzeImage();
+      };
+      reader.readAsDataURL(file);
+    }
+
+    async function analyzeImage() {
+      document.getElementById('loading').classList.add('active');
+      document.getElementById('results-area').style.display = 'none';
+
+      try {
+        const resp = await fetch('/api/analyze', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ image: currentImageBase64 }),
+        });
+
+        const data = await resp.json();
+
+        if (data.error) {
+          alert(data.error);
+          document.getElementById('loading').classList.remove('active');
+          return;
+        }
+
+        renderResults(data.matches);
+      } catch (err) {
+        alert('Failed to analyze image. Please try again.');
+      }
+
+      document.getElementById('loading').classList.remove('active');
+    }
+
+    function renderResults(matches) {
+      const area = document.getElementById('results-area');
+      area.style.display = 'block';
+
+      area.innerHTML = matches.map((m, i) => {
+        const altOptions = m.alternatives.map((a, ai) =>
+          `<option value="${ai}" ${ai === 0 ? 'selected' : ''}>${a.food} (${a.portion} = ${a.carbs}g)</option>`
+        ).join('');
+
+        const hasAlts = m.alternatives.length > 0;
+        const matchInfo = m.bestMatch
+          ? `Matched: ${m.bestMatch.food} (${m.bestMatch.portion})`
+          : 'No match found in database';
+
+        return `<div class="result-item" data-index="${i}">
+          <div class="food-identified">${m.identified}</div>
+          <div class="match-info">${matchInfo}</div>
+          ${hasAlts ? `<select onchange="recalcCarbs(${i}, this)" id="alt-select-${i}">${altOptions}</select>` : ''}
+          <div class="weight-input-row">
+            <label>Weight:</label>
+            <input type="number" id="weight-${i}" value="${m.estimatedWeight}" min="1"
+              oninput="recalcCarbsFromWeight(${i})">
+            <label>g</label>
+            <span class="calc-carbs" id="carbs-${i}">${m.calculatedCarbs || '?'}g carbs</span>
+          </div>
+        </div>`;
+      }).join('') +
+      `<button class="confirm-btn" onclick="confirmResults()">Add to Today's Meals</button>`;
+
+      // Store matches for later
+      area.dataset.matches = JSON.stringify(matches);
+    }
+
+    function recalcCarbs(index, select) {
+      const area = document.getElementById('results-area');
+      const matches = JSON.parse(area.dataset.matches);
+      const m = matches[index];
+      const alt = m.alternatives[select.value];
+      const weight = parseInt(document.getElementById(`weight-${index}`).value) || 0;
+
+      if (alt && alt.portionWeight) {
+        const carbsPer100g = (alt.carbs / alt.portionWeight) * 100;
+        const calc = Math.round((carbsPer100g * weight) / 100);
+        document.getElementById(`carbs-${index}`).textContent = calc + 'g carbs';
+      } else if (alt) {
+        document.getElementById(`carbs-${index}`).textContent = alt.carbs + 'g carbs';
+      }
+    }
+
+    function recalcCarbsFromWeight(index) {
+      const select = document.getElementById(`alt-select-${index}`);
+      if (select) recalcCarbs(index, select);
+    }
+
+    function confirmResults() {
+      const area = document.getElementById('results-area');
+      const matches = JSON.parse(area.dataset.matches);
+      const items = [];
+
+      matches.forEach((m, i) => {
+        const weight = parseInt(document.getElementById(`weight-${i}`).value) || 0;
+        const carbsText = document.getElementById(`carbs-${i}`).textContent;
+        const carbs = parseInt(carbsText) || 0;
+
+        const select = document.getElementById(`alt-select-${i}`);
+        const selectedAlt = select ? m.alternatives[select.value] : m.bestMatch;
+        const name = selectedAlt ? selectedAlt.food : m.identified;
+
+        items.push({ name, weight, carbs });
+      });
+
+      if (items.length > 0) {
+        const now = new Date();
+        todayMeals.push({
+          time: now.toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit' }),
+          items,
+        });
+        saveMeals();
+      }
+
+      closeAllModals();
+    }
+
+    // Search functionality
+    function handleSearch(event) {
+      const query = event.target.value.toLowerCase().trim();
+      const results = document.getElementById('search-results');
+
+      if (query.length < 2) {
+        results.innerHTML = '';
+        return;
+      }
+
+      const matches = allFoods.filter(f =>
+        f.food.toLowerCase().includes(query)
+      ).slice(0, 30);
+
+      results.innerHTML = matches.map((f, i) =>
+        `<div class="search-item" onclick='selectSearchFood(${JSON.stringify(f).replace(/'/g, "&#39;")})'>
+          <div class="name">${f.food}</div>
+          <div class="detail">${f.portion} = ${f.carbs}g carbs</div>
+        </div>`
+      ).join('') || '<div class="empty-state"><p>No foods found</p></div>';
+    }
+
+    function selectSearchFood(food) {
+      closeAllModals();
+
+      const weightMatch = food.portion.match(/(\d+)\s*g/);
+      const portionWeight = weightMatch ? parseInt(weightMatch[1]) : 100;
+      const carbsPer100g = portionWeight ? (food.carbs / portionWeight) * 100 : food.carbs;
+
+      document.getElementById('manual-modal').classList.add('active');
+      document.getElementById('manual-food-info').innerHTML = `
+        <div class="result-item">
+          <div class="food-identified">${food.food}</div>
+          <div class="match-info">Standard: ${food.portion} = ${food.carbs}g carbs</div>
+          <div class="weight-input-row">
+            <label>Weight:</label>
+            <input type="number" id="manual-weight" value="${portionWeight}" min="1"
+              oninput="updateManualCarbs(${carbsPer100g})">
+            <label>g</label>
+            <span class="calc-carbs" id="manual-carbs">${food.carbs}g carbs</span>
+          </div>
+        </div>
+        <button class="confirm-btn" onclick="confirmManualFood('${food.food.replace(/'/g, "\\'")}', ${carbsPer100g})">
+          Add to Today's Meals
+        </button>`;
+    }
+
+    function updateManualCarbs(carbsPer100g) {
+      const weight = parseInt(document.getElementById('manual-weight').value) || 0;
+      const carbs = Math.round((carbsPer100g * weight) / 100);
+      document.getElementById('manual-carbs').textContent = carbs + 'g carbs';
+    }
+
+    function confirmManualFood(name, carbsPer100g) {
+      const weight = parseInt(document.getElementById('manual-weight').value) || 0;
+      const carbs = Math.round((carbsPer100g * weight) / 100);
+
+      const now = new Date();
+      todayMeals.push({
+        time: now.toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit' }),
+        items: [{ name, weight, carbs }],
+      });
+      saveMeals();
+      closeAllModals();
+    }
+
+    // Init
+    loadMeals();
+  </script>
+</body>
+</html>

@@ -1,0 +1,5252 @@
+[
+  {
+    "food": "Redcurrants – fresh",
+    "portion": "1 bowl (100 g)",
+    "carbs": 5
+  },
+  {
+    "food": "Potato sauce – Anders Calvé®",
+    "portion": "1 sauce spoon (25 ml)",
+    "carbs": 0
+  },
+  {
+    "food": "Potatoes – French fries",
+    "portion": "1 potato spoon (50 g)",
+    "carbs": 19
+  },
+  {
+    "food": "Potatoes – French fries",
+    "portion": "1 bag (150 g)",
+    "carbs": 57
+  },
+  {
+    "food": "Potatoes – fried",
+    "portion": "1 large spoon (50 g)",
+    "carbs": 8
+  },
+  {
+    "food": "Potatoes – boiled",
+    "portion": "1 piece (50 g)",
+    "carbs": 8
+  },
+  {
+    "food": "Potatoes – boiled",
+    "portion": "1 serving spoon (70 g)",
+    "carbs": 12
+  },
+  {
+    "food": "Potato croquette",
+    "portion": "1 piece (30 g)",
+    "carbs": 9
+  },
+  {
+    "food": "Potato flour",
+    "portion": "1 tablespoon (10 g)",
+    "carbs": 8
+  },
+  {
+    "food": "Mashed potato",
+    "portion": "1 potato spoon (50 g)",
+    "carbs": 7
+  },
+  {
+    "food": "Instant mashed potato, prepared",
+    "portion": "1 potato spoon (50 g)",
+    "carbs": 6
+  },
+  {
+    "food": "Strawberries – in syrup",
+    "portion": "1 bowl (125 g)",
+    "carbs": 21
+  },
+  {
+    "food": "Strawberries – fresh",
+    "portion": "1 bowl (100 g)",
+    "carbs": 5
+  },
+  {
+    "food": "Apricots – dried",
+    "portion": "1 piece (3 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Apricots – soaked",
+    "portion": "1 tablespoon (25 g)",
+    "carbs": 8
+  },
+  {
+    "food": "Apricots – in syrup",
+    "portion": "1 piece (40 g)",
+    "carbs": 6
+  },
+  {
+    "food": "Apricots – fresh",
+    "portion": "1 piece (20 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Back ham",
+    "portion": "1 serving (20 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Actimel® (Danone)",
+    "portion": "1 bottle (100 g)",
+    "carbs": 12
+  },
+  {
+    "food": "Actimel® light",
+    "portion": "1 bottle (100 g)",
+    "carbs": 4
+  },
+  {
+    "food": "Activia® start, various flavours",
+    "portion": "1 bottle (125 g)",
+    "carbs": 14
+  },
+  {
+    "food": "Activia® fruit yoghurt (Danone)",
+    "portion": "1 pot (125 g)",
+    "carbs": 17
+  },
+  {
+    "food": "Activia® full-fat yoghurt natural (Danone)",
+    "portion": "1 pot (125 g)",
+    "carbs": 6
+  },
+  {
+    "food": "Activia® yoghurt 0% fat with fruit",
+    "portion": "1 pot (125 g)",
+    "carbs": 11
+  },
+  {
+    "food": "Activia® yoghurt double 0% fat/sugar",
+    "portion": "1 pot (125 g)",
+    "carbs": 10
+  },
+  {
+    "food": "Non-alcoholic / low-alcohol beer",
+    "portion": "1 beer glass (250 ml)",
+    "carbs": 15
+  },
+  {
+    "food": "All Bran® (Kellogg's)",
+    "portion": "1 tablespoon (5 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Alpro® soy cream",
+    "portion": "1 dash (25 ml)",
+    "carbs": 1
+  },
+  {
+    "food": "Alpro® soy dessert – choco, praline, caramel, vanilla",
+    "portion": "1 bowl (150 ml)",
+    "carbs": 21
+  },
+  {
+    "food": "Alpro® soy drink – choco, strawberry, forest fruits, banana, vanilla",
+    "portion": "1 carton (250 ml)",
+    "carbs": 24
+  },
+  {
+    "food": "Alpro® soy drink \"no added sugar or salt\"",
+    "portion": "1 glass (200 ml)",
+    "carbs": 0
+  },
+  {
+    "food": "Alpro® soy drink \"enriched with calcium\"",
+    "portion": "1 glass (200 ml)",
+    "carbs": 5
+  },
+  {
+    "food": "Alpro® dessert (custard) – vanilla, choco, caramel",
+    "portion": "1 pot (125 ml)",
+    "carbs": 13
+  },
+  {
+    "food": "Almond pastry roll",
+    "portion": "1 piece (60 g)",
+    "carbs": 31
+  },
+  {
+    "food": "Almonds",
+    "portion": "1 handful (20 g)",
+    "carbs": 4
+  },
+  {
+    "food": "Almond stick",
+    "portion": "1 piece (4 cm)",
+    "carbs": 17
+  },
+  {
+    "food": "Pineapple – in syrup",
+    "portion": "1 bowl (125 g)",
+    "carbs": 18
+  },
+  {
+    "food": "Pineapple – fresh",
+    "portion": "1 slice (100 g)",
+    "carbs": 12
+  },
+  {
+    "food": "Pineapple juice",
+    "portion": "1 glass (200 ml)",
+    "carbs": 23
+  },
+  {
+    "food": "Aniseed sprinkles",
+    "portion": "1 serving (15 g)",
+    "carbs": 15
+  },
+  {
+    "food": "Apple – dried",
+    "portion": "1 portion (50 g)",
+    "carbs": 33
+  },
+  {
+    "food": "Apple – fresh",
+    "portion": "1 piece (135 g)",
+    "carbs": 18
+  },
+  {
+    "food": "Apple fritter",
+    "portion": "1 piece (55 g)",
+    "carbs": 15
+  },
+  {
+    "food": "Apple square pastry",
+    "portion": "1 piece (170 g)",
+    "carbs": 66
+  },
+  {
+    "food": "Apple turnover",
+    "portion": "1 piece (100 g)",
+    "carbs": 36
+  },
+  {
+    "food": "Apple sauce with sugar",
+    "portion": "1 bowl (125 g)",
+    "carbs": 24
+  },
+  {
+    "food": "Apple sauce without sugar",
+    "portion": "1 bowl (125 g)",
+    "carbs": 15
+  },
+  {
+    "food": "Apple-pear syrup",
+    "portion": "1 serving (15 g)",
+    "carbs": 9
+  },
+  {
+    "food": "Apple pulp (sugar-free)",
+    "portion": "1 bowl (125 g)",
+    "carbs": 13
+  },
+  {
+    "food": "Apple juice (unsweetened)",
+    "portion": "1 glass (200 ml)",
+    "carbs": 16
+  },
+  {
+    "food": "Apple syrup",
+    "portion": "1 serving (15 g)",
+    "carbs": 8
+  },
+  {
+    "food": "Apple pie",
+    "portion": "1 slice (100 g)",
+    "carbs": 41
+  },
+  {
+    "food": "Aquarius®",
+    "portion": "1 bottle (500 ml)",
+    "carbs": 35
+  },
+  {
+    "food": "Asparagus",
+    "portion": "1 piece (5 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Atjar pickles",
+    "portion": "1 tablespoon (40 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Gherkins, sweet &amp; sour",
+    "portion": "1 piece (10 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Avocado",
+    "portion": "½ (90 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Babi pangang (no rice)",
+    "portion": "1 serving spoon (60 g)",
+    "carbs": 3
+  },
+  {
+    "food": "Cooking fat – diet/liquid",
+    "portion": "1 tablespoon (10 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Cooking fat – block",
+    "portion": "1 tablespoon (10 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Beef braising steak",
+    "portion": "1 piece (75 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Baklava",
+    "portion": "1 piece (30 g)",
+    "carbs": 16
+  },
+  {
+    "food": "Bambix breakfast product®",
+    "portion": "1 tablespoon (3 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Bambix rice flour",
+    "portion": "1 tablespoon (3 g)",
+    "carbs": 3
+  },
+  {
+    "food": "Bambix porridge®",
+    "portion": "1 bowl (150 ml)",
+    "carbs": 13
+  },
+  {
+    "food": "Bambix porridge®",
+    "portion": "1 plate (250 ml)",
+    "carbs": 21
+  },
+  {
+    "food": "Bami goreng (no egg)",
+    "portion": "1 vegetable spoon (60 g)",
+    "carbs": 16
+  },
+  {
+    "food": "Bami ball",
+    "portion": "1 piece (85 g)",
+    "carbs": 26
+  },
+  {
+    "food": "Bammetje® (Pijnenburg)",
+    "portion": "1 piece (65 g)",
+    "carbs": 43
+  },
+  {
+    "food": "Banana",
+    "portion": "1 piece (130 g)",
+    "carbs": 27
+  },
+  {
+    "food": "Almond pastry stick",
+    "portion": "1 piece (25 g)",
+    "carbs": 13
+  },
+  {
+    "food": "Bapao bun",
+    "portion": "1 piece (120 g)",
+    "carbs": 45
+  },
+  {
+    "food": "Barbecue sauce",
+    "portion": "1 sauce spoon (25 ml)",
+    "carbs": 6
+  },
+  {
+    "food": "Brown/golden caster sugar",
+    "portion": "1 serving (10 g)",
+    "carbs": 10
+  },
+  {
+    "food": "Bastogne biscuit",
+    "portion": "1 piece (10 g)",
+    "carbs": 7
+  },
+  {
+    "food": "Berliner doughnut",
+    "portion": "1 piece (80 g)",
+    "carbs": 37
+  },
+  {
+    "food": "Rusk",
+    "portion": "1 piece (10 g)",
+    "carbs": 7
+  },
+  {
+    "food": "Rusk – low sodium",
+    "portion": "1 piece (10 g)",
+    "carbs": 7
+  },
+  {
+    "food": "Rusk – wholemeal",
+    "portion": "1 piece (10 g)",
+    "carbs": 6
+  },
+  {
+    "food": "Redcurrants",
+    "portion": "1 bowl (125 g)",
+    "carbs": 6
+  },
+  {
+    "food": "Blackcurrants",
+    "portion": "1 bowl (125 g)",
+    "carbs": 10
+  },
+  {
+    "food": "Blackcurrant juice",
+    "portion": "1 glass (200 ml)",
+    "carbs": 19
+  },
+  {
+    "food": "Beetroot juice",
+    "portion": "1 glass (200 ml)",
+    "carbs": 16
+  },
+  {
+    "food": "Thickeners: potato starch",
+    "portion": "1 tablespoon (10 g)",
+    "carbs": 8
+  },
+  {
+    "food": "Thickeners: custard powder",
+    "portion": "1 tablespoon (10 g)",
+    "carbs": 9
+  },
+  {
+    "food": "Thickeners: gelatine",
+    "portion": "1 teaspoon/leaf",
+    "carbs": 0
+  },
+  {
+    "food": "Thickeners: semolina",
+    "portion": "1 tablespoon (9 g)",
+    "carbs": 6
+  },
+  {
+    "food": "Thickeners: oat flakes",
+    "portion": "1 tablespoon (5 g)",
+    "carbs": 3
+  },
+  {
+    "food": "Thickeners: cornstarch",
+    "portion": "1 tablespoon (5 g)",
+    "carbs": 4
+  },
+  {
+    "food": "Thickeners: rice flour",
+    "portion": "1 tablespoon (9 g)",
+    "carbs": 7
+  },
+  {
+    "food": "Thickeners: wheat flour",
+    "portion": "1 tablespoon (7 g)",
+    "carbs": 5
+  },
+  {
+    "food": "Thickeners: wholemeal flour",
+    "portion": "1 tablespoon (9 g)",
+    "carbs": 6
+  },
+  {
+    "food": "Thickeners: vermicelli",
+    "portion": "1 tablespoon (9 g)",
+    "carbs": 6
+  },
+  {
+    "food": "Chocolate biscuit",
+    "portion": "1 piece (15 g)",
+    "carbs": 9
+  },
+  {
+    "food": "Savoury biscuit",
+    "portion": "1 piece (4 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Small biscuit",
+    "portion": "1 piece (5 g)",
+    "carbs": 4
+  },
+  {
+    "food": "Wholemeal biscuit",
+    "portion": "1 piece (10 g)",
+    "carbs": 7
+  },
+  {
+    "food": "Bitterbal (Dutch snack)",
+    "portion": "1 piece (15 g)",
+    "carbs": 3
+  },
+  {
+    "food": "Puff pastry",
+    "portion": "1 sheet (40 g)",
+    "carbs": 16
+  },
+  {
+    "food": "Filo pastry",
+    "portion": "1 sheet (10 g)",
+    "carbs": 6
+  },
+  {
+    "food": "Flour",
+    "portion": "1 tablespoon (10 g)",
+    "carbs": 7
+  },
+  {
+    "food": "Cauliflower sauce (with flour &amp; butter)",
+    "portion": "1 sauce spoon (25 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Boemboe spice paste (Conimex®)",
+    "portion": "1 sauce spoon (25 g)",
+    "carbs": 7
+  },
+  {
+    "food": "Goat's foot biscuit",
+    "portion": "1 piece (10 g)",
+    "carbs": 6
+  },
+  {
+    "food": "Smoked buckling",
+    "portion": "1 piece (110 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Steamed buckling",
+    "portion": "1 piece (110 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Chocolate truffle",
+    "portion": "1 piece (15 g)",
+    "carbs": 8
+  },
+  {
+    "food": "Brown/white beans – dried",
+    "portion": "1 vegetable spoon (50 g)",
+    "carbs": 22
+  },
+  {
+    "food": "Brown beans – cooked",
+    "portion": "1 vegetable spoon (60 g)",
+    "carbs": 10
+  },
+  {
+    "food": "White beans in tomato sauce",
+    "portion": "1 vegetable spoon (70 g)",
+    "carbs": 9
+  },
+  {
+    "food": "Cocktail nuts",
+    "portion": "1 handful (25 g)",
+    "carbs": 11
+  },
+  {
+    "food": "Blueberries, fresh",
+    "portion": "1 bowl (100 g)",
+    "carbs": 6
+  },
+  {
+    "food": "Blueberries, in syrup",
+    "portion": "1 bowl (125 g)",
+    "carbs": 23
+  },
+  {
+    "food": "Bossche bol (cream puff)",
+    "portion": "1 piece (75 g)",
+    "carbs": 17
+  },
+  {
+    "food": "Butter – cream",
+    "portion": "1 teaspoon (5 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Butter – half-fat cream",
+    "portion": "1 teaspoon (5 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Butter – unsalted cream",
+    "portion": "1 teaspoon (5 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Butter cake",
+    "portion": "1 block (20 g)",
+    "carbs": 11
+  },
+  {
+    "food": "Bouillon/broth",
+    "portion": "1 cup (250 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Bounty®",
+    "portion": "1 bar (55 g)",
+    "carbs": 32
+  },
+  {
+    "food": "Bounty mini®",
+    "portion": "1 piece (15 g)",
+    "carbs": 9
+  },
+  {
+    "food": "Boursin® on toast",
+    "portion": "1 toast (10 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Pork bratwurst",
+    "portion": "1 piece (90 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Beef bratwurst",
+    "portion": "1 piece (90 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Brado",
+    "portion": "1 piece (110 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Blackberries – fresh",
+    "portion": "1 bowl (125 g)",
+    "carbs": 8
+  },
+  {
+    "food": "Breaker® with seeds (Friesche Vlag)",
+    "portion": "1 piece (200 g)",
+    "carbs": 28
+  },
+  {
+    "food": "Breaker® without seeds (Friesche Vlag)",
+    "portion": "1 piece (200 g)",
+    "carbs": 28
+  },
+  {
+    "food": "Breaker® Breakfast (Friesche Vlag)",
+    "portion": "1 piece (200 g)",
+    "carbs": 30
+  },
+  {
+    "food": "Breaker® light (Friesche Vlag)",
+    "portion": "1 piece (200 g)",
+    "carbs": 10
+  },
+  {
+    "food": "Brie on toast",
+    "portion": "1 toast (10 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Brinta porridge, no sugar",
+    "portion": "1 plate (250 ml)",
+    "carbs": 38
+  },
+  {
+    "food": "Bread – Blue Band Good Start®",
+    "portion": "1 slice (35 g)",
+    "carbs": 14
+  },
+  {
+    "food": "Bread – brown",
+    "portion": "1 slice (35 g)",
+    "carbs": 15
+  },
+  {
+    "food": "Bread – currant, with marzipan",
+    "portion": "1 slice (40 g)",
+    "carbs": 21
+  },
+  {
+    "food": "Bread – currant, without marzipan",
+    "portion": "1 slice (35 g)",
+    "carbs": 19
+  },
+  {
+    "food": "Bread – dark rye",
+    "portion": "1 slice (45 g)",
+    "carbs": 16
+  },
+  {
+    "food": "Bread – light rye",
+    "portion": "1 slice (25 g)",
+    "carbs": 11
+  },
+  {
+    "food": "Bread – raisin",
+    "portion": "1 slice (35 g)",
+    "carbs": 18
+  },
+  {
+    "food": "Bread – raisin, with marzipan",
+    "portion": "1 slice (40 g)",
+    "carbs": 20
+  },
+  {
+    "food": "Bread – baguette white/brown",
+    "portion": "1 slice (10 g)",
+    "carbs": 5
+  },
+  {
+    "food": "Bread – wholemeal",
+    "portion": "1 slice (35 g)",
+    "carbs": 14
+  },
+  {
+    "food": "Bread – white",
+    "portion": "1 slice (35 g)",
+    "carbs": 17
+  },
+  {
+    "food": "Brown roll",
+    "portion": "1 piece (50 g)",
+    "carbs": 21
+  },
+  {
+    "food": "White roll",
+    "portion": "1 piece (50 g)",
+    "carbs": 24
+  },
+  {
+    "food": "Brown bean soup",
+    "portion": "1 cup (200 ml)",
+    "carbs": 15
+  },
+  {
+    "food": "Brown bean soup",
+    "portion": "1 bowl (250 ml)",
+    "carbs": 19
+  },
+  {
+    "food": "Btween® chocolate (Hero)",
+    "portion": "1 bar (25 g)",
+    "carbs": 16
+  },
+  {
+    "food": "Btween® coconut (Hero)",
+    "portion": "1 bar (25 g)",
+    "carbs": 14
+  },
+  {
+    "food": "Btween® Free chocolate (sugar-free)",
+    "portion": "1 bar (25 g)",
+    "carbs": 17
+  },
+  {
+    "food": "Bulgarian yoghurt",
+    "portion": "1 bowl (150 ml)",
+    "carbs": 9
+  },
+  {
+    "food": "Bulgarian yoghurt – low-fat",
+    "portion": "1 bowl (150 ml)",
+    "carbs": 9
+  },
+  {
+    "food": "Bulgarian yoghurt + fruit",
+    "portion": "1 bowl (150 ml)",
+    "carbs": 26
+  },
+  {
+    "food": "Cake",
+    "portion": "1 slice (30 g)",
+    "carbs": 13
+  },
+  {
+    "food": "Cake, sugar-free",
+    "portion": "1 slice (30 g)",
+    "carbs": 6
+  },
+  {
+    "food": "Camembert (30+) on toast",
+    "portion": "1 toast (15 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Camembert (45+) on toast",
+    "portion": "1 toast (15 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Candy bar, large",
+    "portion": "1 piece (60 g)",
+    "carbs": 38
+  },
+  {
+    "food": "Candy bar, small",
+    "portion": "1 piece (20 g)",
+    "carbs": 13
+  },
+  {
+    "food": "Cassava chips",
+    "portion": "1 handful (25 g)",
+    "carbs": 17
+  },
+  {
+    "food": "Cashew nuts",
+    "portion": "1 handful (25 g)",
+    "carbs": 5
+  },
+  {
+    "food": "Kasseler rib on bread",
+    "portion": "1 slice (15 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Cervelat sausage on bread",
+    "portion": "1 slice (15 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Mushrooms",
+    "portion": "1 serving spoon (50 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Chilli con carne",
+    "portion": "1 large spoon (70 g)",
+    "carbs": 6
+  },
+  {
+    "food": "Chipolata tart",
+    "portion": "1 slice (100 g)",
+    "carbs": 29
+  },
+  {
+    "food": "Crisps",
+    "portion": "1 small bag (30 g)",
+    "carbs": 16
+  },
+  {
+    "food": "Crisps",
+    "portion": "1 handful (10 g)",
+    "carbs": 5
+  },
+  {
+    "food": "Crisps light",
+    "portion": "1 handful (10 g)",
+    "carbs": 6
+  },
+  {
+    "food": "Tortilla chips",
+    "portion": "1 handful (15 g)",
+    "carbs": 9
+  },
+  {
+    "food": "Chocolate, milk/dark",
+    "portion": "1 bar (45 g)",
+    "carbs": 27
+  },
+  {
+    "food": "Chocolate – milk, sugar-free",
+    "portion": "1 bar (45 g)",
+    "carbs": 5
+  },
+  {
+    "food": "Chocolate with nuts",
+    "portion": "1 bar (45 g)",
+    "carbs": 22
+  },
+  {
+    "food": "Chocolate – nuts, sugar-free",
+    "portion": "1 bar (28 g)",
+    "carbs": 5
+  },
+  {
+    "food": "Chocolate – dark, sugar-free",
+    "portion": "1 bar (45 g)",
+    "carbs": 1.5
+  },
+  {
+    "food": "Chocolate sprinkles, milk/dark",
+    "portion": "1 serving (15 g)",
+    "carbs": 11
+  },
+  {
+    "food": "Chocolate milk – skimmed",
+    "portion": "1 mug (250 ml)",
+    "carbs": 29
+  },
+  {
+    "food": "Chocolate milk – semi-skimmed",
+    "portion": "1 mug (250 ml)",
+    "carbs": 31
+  },
+  {
+    "food": "Chocolate milk – full-fat",
+    "portion": "1 mug (250 ml)",
+    "carbs": 30
+  },
+  {
+    "food": "Chocolate mousse",
+    "portion": "1 pot (60 g)",
+    "carbs": 14
+  },
+  {
+    "food": "Chocolate mousse – light",
+    "portion": "1 pot (60 g)",
+    "carbs": 9
+  },
+  {
+    "food": "Chocolate spread",
+    "portion": "1 serving (15 g)",
+    "carbs": 9
+  },
+  {
+    "food": "Chocolate sauce – Tova®",
+    "portion": "1 sauce spoon (25 ml)",
+    "carbs": 15
+  },
+  {
+    "food": "Chocolate flakes, milk/dark",
+    "portion": "1 serving (15 g)",
+    "carbs": 11
+  },
+  {
+    "food": "Chocomel® – semi-skimmed",
+    "portion": "1 mug (250 ml)",
+    "carbs": 30
+  },
+  {
+    "food": "Chocomel® – light",
+    "portion": "1 mug (250 ml)",
+    "carbs": 13
+  },
+  {
+    "food": "Chocomel® – full-fat",
+    "portion": "1 mug (250 ml)",
+    "carbs": 30
+  },
+  {
+    "food": "Chocoprince®",
+    "portion": "1 piece (25 g)",
+    "carbs": 17
+  },
+  {
+    "food": "Lemon",
+    "portion": "1 piece (100 g)",
+    "carbs": 3
+  },
+  {
+    "food": "Cocktail sauce",
+    "portion": "1 sauce spoon (25 ml)",
+    "carbs": 3
+  },
+  {
+    "food": "Coffee creamer",
+    "portion": "1 sachet (2 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Coca-Cola®",
+    "portion": "1 glass (200 ml)",
+    "carbs": 21
+  },
+  {
+    "food": "Coca-Cola® light",
+    "portion": "1 glass (200 ml)",
+    "carbs": 0
+  },
+  {
+    "food": "Continue, Liga® chocolate",
+    "portion": "1 piece (15 g)",
+    "carbs": 10
+  },
+  {
+    "food": "Corned beef on bread",
+    "portion": "1 slice (15 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Cornflakes",
+    "portion": "3 tablespoons (12 g)",
+    "carbs": 10
+  },
+  {
+    "food": "Cottage cheese",
+    "portion": "1 serving (20 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Couscous",
+    "portion": "1 serving spoon (30 g)",
+    "carbs": 8
+  },
+  {
+    "food": "Cracker – Vitalu",
+    "portion": "1 piece (15 g)",
+    "carbs": 9
+  },
+  {
+    "food": "Cracotte",
+    "portion": "1 piece (5 g)",
+    "carbs": 4
+  },
+  {
+    "food": "Cracotte, wholemeal",
+    "portion": "1 piece (5 g)",
+    "carbs": 4
+  },
+  {
+    "food": "Cream cracker",
+    "portion": "1 piece (10 g)",
+    "carbs": 7
+  },
+  {
+    "food": "Crème fraîche",
+    "portion": "1 tablespoon (10 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Crème fraîche – half-fat",
+    "portion": "1 tablespoon (10 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Croissant",
+    "portion": "1 piece (40 g)",
+    "carbs": 17
+  },
+  {
+    "food": "Crystal Clear light®",
+    "portion": "1 glass (250 ml)",
+    "carbs": 0
+  },
+  {
+    "food": "Cup-a-Soup®",
+    "portion": "1 cup (175 ml)",
+    "carbs": 9
+  },
+  {
+    "food": "Dates – candied",
+    "portion": "1 piece (5 g)",
+    "carbs": 4
+  },
+  {
+    "food": "Dates – fresh",
+    "portion": "1 piece (5 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Danoontje®",
+    "portion": "1 small pot (50 g)",
+    "carbs": 6
+  },
+  {
+    "food": "Dextro glucose tablets",
+    "portion": "1 piece (3 g)",
+    "carbs": 3
+  },
+  {
+    "food": "Diet low-fat spread",
+    "portion": "1 tablespoon (5 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Diet margarine",
+    "portion": "1 tablespoon (5 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Diet oil",
+    "portion": "1 tablespoon (5 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Concentrated juice – apple, prepared",
+    "portion": "1 glass (20 ml)",
+    "carbs": 14
+  },
+  {
+    "food": "Doughnut",
+    "portion": "1 piece (55 g)",
+    "carbs": 19
+  },
+  {
+    "food": "Garden peas",
+    "portion": "1 large spoon (50 g)",
+    "carbs": 6
+  },
+  {
+    "food": "Breakfast drink – Wake Up, Brinta®",
+    "portion": "1 sachet (25 g)",
+    "carbs": 17
+  },
+  {
+    "food": "Breakfast drink – Good Morning, Mona®",
+    "portion": "per 150 ml",
+    "carbs": 23
+  },
+  {
+    "food": "Breakfast drink – Good Morning original, Mona®",
+    "portion": "1 carton (500 ml)",
+    "carbs": 59
+  },
+  {
+    "food": "Breakfast drink – Good Morning light, Mona®",
+    "portion": "1 carton (500 ml)",
+    "carbs": 27
+  },
+  {
+    "food": "Breakfast drink – Good Morning fruit, Mona®",
+    "portion": "1 carton (500 ml)",
+    "carbs": 64
+  },
+  {
+    "food": "Fruit breakfast drink – Hero®",
+    "portion": "1 glass (250 ml)",
+    "carbs": 34
+  },
+  {
+    "food": "Fruit breakfast drink – Hero®",
+    "portion": "1 bottle (330 ml)",
+    "carbs": 45
+  },
+  {
+    "food": "Drinking yoghurt Optimel®",
+    "portion": "1 mug (250 ml)",
+    "carbs": 10
+  },
+  {
+    "food": "Liquorice – all varieties",
+    "portion": "1 piece (5 g)",
+    "carbs": 4
+  },
+  {
+    "food": "English liquorice",
+    "portion": "1 piece (5 g)",
+    "carbs": 4
+  },
+  {
+    "food": "Liquorice – sugar-free",
+    "portion": "1 piece (5 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Grapes, bunch (125 g)",
+    "portion": "1 bunch (125 g)",
+    "carbs": 21
+  },
+  {
+    "food": "Grape juice",
+    "portion": "1 glass (200 ml)",
+    "carbs": 32
+  },
+  {
+    "food": "Dubbeldrank®",
+    "portion": "1 glass (200 ml)",
+    "carbs": 26
+  },
+  {
+    "food": "Dubbelfriss®",
+    "portion": "1 glass (200 ml)",
+    "carbs": 20
+  },
+  {
+    "food": "Dubbelfriss light®",
+    "portion": "1 glass (200 ml)",
+    "carbs": 7
+  },
+  {
+    "food": "Egg – fried/boiled",
+    "portion": "1 piece (50 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Egg cake",
+    "portion": "1 piece (30 g)",
+    "carbs": 18
+  },
+  {
+    "food": "Egg salad on toast",
+    "portion": "1 toast (15 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Egg salad on bread",
+    "portion": "1 slice (30 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Green peas, cooked",
+    "portion": "1 serving spoon (60 g)",
+    "carbs": 10
+  },
+  {
+    "food": "Pea soup with bacon or sausage",
+    "portion": "1 cup (200 ml)",
+    "carbs": 18
+  },
+  {
+    "food": "Pea soup with bacon or sausage",
+    "portion": "1 bowl (250 ml)",
+    "carbs": 23
+  },
+  {
+    "food": "Evergreen currant (Liga)®",
+    "portion": "1 piece (19 g)",
+    "carbs": 12
+  },
+  {
+    "food": "Falafel",
+    "portion": "1 piece (20 g)",
+    "carbs": 3
+  },
+  {
+    "food": "Farfalle pasta",
+    "portion": "1 serving spoon",
+    "carbs": 14
+  },
+  {
+    "food": "Steak tartare on bread",
+    "portion": "1 slice (20 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Pancakes (thin)",
+    "portion": "1 piece (70 g)",
+    "carbs": 20
+  },
+  {
+    "food": "Foe yong hai (no rice)",
+    "portion": "1 vegetable spoon (50 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Trout – fried",
+    "portion": "1 piece (120 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Trout – cooked",
+    "portion": "1 piece (100 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Raspberries – fresh",
+    "portion": "1 bowl (100 g)",
+    "carbs": 7
+  },
+  {
+    "food": "Raspberries – in syrup",
+    "portion": "1 bowl (125 g)",
+    "carbs": 28
+  },
+  {
+    "food": "French cheese, average on toast",
+    "portion": "1 large toast (15 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Fricandeau on bread",
+    "portion": "1 slice (15 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Frikandel (Dutch snack)",
+    "portion": "1 piece (75 g)",
+    "carbs": 6
+  },
+  {
+    "food": "Frikandel sauce",
+    "portion": "1 sauce spoon (25 ml)",
+    "carbs": 6
+  },
+  {
+    "food": "Soft drink",
+    "portion": "1 glass (200 ml)",
+    "carbs": 20
+  },
+  {
+    "food": "Soft drink light",
+    "portion": "1 glass (200 ml)",
+    "carbs": 0
+  },
+  {
+    "food": "Chips sauce – 25% oil",
+    "portion": "1 sauce spoon (25 ml)",
+    "carbs": 3
+  },
+  {
+    "food": "Chips sauce – 35% oil",
+    "portion": "1 sauce spoon (25 ml)",
+    "carbs": 3
+  },
+  {
+    "food": "Fruit, average – fresh",
+    "portion": "1 portion (125 g)",
+    "carbs": 13
+  },
+  {
+    "food": "Fruit, fresh (non-citrus)",
+    "portion": "1 bowl (125 g)",
+    "carbs": 17
+  },
+  {
+    "food": "Fruit, fresh citrus",
+    "portion": "1 bowl (125 g)",
+    "carbs": 11
+  },
+  {
+    "food": "Fruit2day (Hero)®",
+    "portion": "1 bottle (200 ml)",
+    "carbs": 27
+  },
+  {
+    "food": "Fruit cocktail – in syrup",
+    "portion": "1 bowl (150 g)",
+    "carbs": 21
+  },
+  {
+    "food": "Fusilli",
+    "portion": "1 serving spoon (50 g)",
+    "carbs": 14
+  },
+  {
+    "food": "Gado gado (no rice and egg)",
+    "portion": "1 vegetable spoon (50 g)",
+    "carbs": 3
+  },
+  {
+    "food": "Prawns/shrimp",
+    "portion": "1 tablespoon (10 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Meatball – mixed meat",
+    "portion": "1 ball (100 g)",
+    "carbs": 8
+  },
+  {
+    "food": "Meatball – beef",
+    "portion": "1 ball (100 g)",
+    "carbs": 5
+  },
+  {
+    "food": "Ground beef – uncooked",
+    "portion": "1 small ball (75 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Roast ground beef on bread",
+    "portion": "1 slice (15 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Gelatine",
+    "portion": "1 teaspoon/leaf",
+    "carbs": 0
+  },
+  {
+    "food": "Gelatine pudding",
+    "portion": "1 bowl (150 g)",
+    "carbs": 20
+  },
+  {
+    "food": "Ginger in syrup",
+    "portion": "1 ball (5 g)",
+    "carbs": 3
+  },
+  {
+    "food": "Filled pastry (gevulde koek)",
+    "portion": "1 piece (60 g)",
+    "carbs": 36
+  },
+  {
+    "food": "Millet – cooked",
+    "portion": "1 spoon (50 g)",
+    "carbs": 12
+  },
+  {
+    "food": "Millet – uncooked",
+    "portion": "1 spoon (50 g)",
+    "carbs": 36
+  },
+  {
+    "food": "Yeast extract (e.g. Marmite)",
+    "portion": "1 slice serving (3 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Good Morning drink Mona®",
+    "portion": "per portion (150 ml)",
+    "carbs": 23
+  },
+  {
+    "food": "Good Morning drinking yoghurt, no sugar, Mona®",
+    "portion": "per portion (150 ml)",
+    "carbs": 16
+  },
+  {
+    "food": "Good Morning quark Mona®",
+    "portion": "per portion (150 ml)",
+    "carbs": 24
+  },
+  {
+    "food": "Good Morning yoghurt Mona®",
+    "portion": "per portion (150 ml)",
+    "carbs": 30
+  },
+  {
+    "food": "Goulash (no rice)",
+    "portion": "1 serving spoon (50 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Grapefruit",
+    "portion": "1 piece (150 g)",
+    "carbs": 10
+  },
+  {
+    "food": "Grapefruit – in syrup",
+    "portion": "1 bowl (125 g)",
+    "carbs": 19
+  },
+  {
+    "food": "Grapefruit juice",
+    "portion": "1 glass (200 g)",
+    "carbs": 15
+  },
+  {
+    "food": "Semolina",
+    "portion": "1 tablespoon (9 g)",
+    "carbs": 6
+  },
+  {
+    "food": "Semolina porridge (ready-made)",
+    "portion": "1 bowl (150 ml)",
+    "carbs": 21
+  },
+  {
+    "food": "Semolina porridge (ready-made)",
+    "portion": "1 plate (250 ml)",
+    "carbs": 35
+  },
+  {
+    "food": "Semolina porridge, no sugar",
+    "portion": "1 bowl (150 ml)",
+    "carbs": 15
+  },
+  {
+    "food": "Vegetables – cooked",
+    "portion": "1 serving spoon (50 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Vegetable juice",
+    "portion": "1 glass (150 ml)",
+    "carbs": 6
+  },
+  {
+    "food": "Vegetable spread on bread",
+    "portion": "1 slice (15 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Vegetable-tomato juice",
+    "portion": "1 glass (200 ml)",
+    "carbs": 7
+  },
+  {
+    "food": "Guava",
+    "portion": "1 piece (90 g)",
+    "carbs": 15
+  },
+  {
+    "food": "Hare",
+    "portion": "1 piece (75 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Loin chop",
+    "portion": "1 piece (100 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Hash/stew",
+    "portion": "1 serving spoon (50 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Chocolate sprinkles",
+    "portion": "1 serving (15 g)",
+    "carbs": 11
+  },
+  {
+    "food": "Chocolate sprinkles – milk, Céréal® (sugar-free)",
+    "portion": "1 serving (15 g)",
+    "carbs": 9
+  },
+  {
+    "food": "Chocolate sprinkles – dark, Céréal® (sugar-free)",
+    "portion": "1 serving (15 g)",
+    "carbs": 8
+  },
+  {
+    "food": "Fruit sprinkles",
+    "portion": "1 serving (15 g)",
+    "carbs": 15
+  },
+  {
+    "food": "Shoulder/neck chop",
+    "portion": "1 piece (85 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Low-fat spread",
+    "portion": "1 tablespoon (5 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Hamburger",
+    "portion": "1 piece (70 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Hamburger on bun with onion",
+    "portion": "1 piece (125 g)",
+    "carbs": 24
+  },
+  {
+    "food": "Ham steak",
+    "portion": "1 piece (70 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Hangop® (Mona) strained yoghurt",
+    "portion": "1 portion (100 g)",
+    "carbs": 14
+  },
+  {
+    "food": "Herring",
+    "portion": "1 piece (75 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Oat flakes",
+    "portion": "1 tablespoon (5 g)",
+    "carbs": 3
+  },
+  {
+    "food": "Oat porridge, no sugar",
+    "portion": "1 bowl (150 ml)",
+    "carbs": 12
+  },
+  {
+    "food": "Hazelnut paste",
+    "portion": "1 serving (15 g)",
+    "carbs": 8
+  },
+  {
+    "food": "Hazelnuts",
+    "portion": "1 handful (25 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Hero Fruit Breakfast®",
+    "portion": "1 portion (200 ml)",
+    "carbs": 28
+  },
+  {
+    "food": "Hero Fruit Breakfast light®",
+    "portion": "1 portion (200 ml)",
+    "carbs": 14
+  },
+  {
+    "food": "Throat lozenge",
+    "portion": "1 piece (5 g)",
+    "carbs": 5
+  },
+  {
+    "food": "Honey",
+    "portion": "1 serving (15 g)",
+    "carbs": 12
+  },
+  {
+    "food": "Coffee candy (hopje)",
+    "portion": "1 piece (5 g)",
+    "carbs": 5
+  },
+  {
+    "food": "Hummus",
+    "portion": "1 serving (20 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Hüttenkäse (cottage cheese)",
+    "portion": "1 serving (15 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Russian salad",
+    "portion": "1 bowl (125 g)",
+    "carbs": 17
+  },
+  {
+    "food": "Iced tea",
+    "portion": "1 glass (200 ml)",
+    "carbs": 16
+  },
+  {
+    "food": "Ice cream, Bounty®",
+    "portion": "1 piece (77 g)",
+    "carbs": 26
+  },
+  {
+    "food": "Ice cream, Cornetto®",
+    "portion": "1 piece (75 g)",
+    "carbs": 26
+  },
+  {
+    "food": "Ice cream with chocolate (Magnum)®",
+    "portion": "1 piece (110 g)",
+    "carbs": 23
+  },
+  {
+    "food": "Ice cream, Mars®",
+    "portion": "1 piece (60 g)",
+    "carbs": 31
+  },
+  {
+    "food": "Ice cream, M&amp;M's Vanilla cone",
+    "portion": "1 piece (110 g)",
+    "carbs": 20
+  },
+  {
+    "food": "Ice cream, dairy",
+    "portion": "1 scoop (50 g)",
+    "carbs": 13
+  },
+  {
+    "food": "Ice cream, Snickers®",
+    "portion": "1 piece (66 g)",
+    "carbs": 33
+  },
+  {
+    "food": "Soft serve ice cream",
+    "portion": "1 piece (70 g)",
+    "carbs": 18
+  },
+  {
+    "food": "Sorbet, fruit",
+    "portion": "1 scoop (50 g)",
+    "carbs": 11
+  },
+  {
+    "food": "Ice cream, sugar-free",
+    "portion": "1 cup (50 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Ice cream, Twix®",
+    "portion": "1 piece (48 g)",
+    "carbs": 31
+  },
+  {
+    "food": "Ice lolly – water-based",
+    "portion": "1 piece (60 g)",
+    "carbs": 13
+  },
+  {
+    "food": "Ice cream wafer",
+    "portion": "1 piece (5 g)",
+    "carbs": 4
+  },
+  {
+    "food": "Isostar®",
+    "portion": "1 can (250 ml)",
+    "carbs": 18
+  },
+  {
+    "food": "Jam",
+    "portion": "1 serving (15 g)",
+    "carbs": 9
+  },
+  {
+    "food": "Jam – reduced sugar",
+    "portion": "1 serving (15 g)",
+    "carbs": 5
+  },
+  {
+    "food": "Jam – fructose sweetened",
+    "portion": "1 serving (15 g)",
+    "carbs": 7
+  },
+  {
+    "food": "Jam – sugar-free, reform",
+    "portion": "1 serving (15 g)",
+    "carbs": 5
+  },
+  {
+    "food": "Japanese mix with peanuts",
+    "portion": "1 handful (10 g)",
+    "carbs": 8
+  },
+  {
+    "food": "Japanese mix without peanuts",
+    "portion": "1 handful (10 g)",
+    "carbs": 9
+  },
+  {
+    "food": "Gravy – natural – Maggi®",
+    "portion": "1 gravy spoon (25 ml)",
+    "carbs": 1
+  },
+  {
+    "food": "Gravy – ready-made – Struik®",
+    "portion": "1 gravy spoon (25 ml)",
+    "carbs": 1
+  },
+  {
+    "food": "Gravy – ready-made – Unox®",
+    "portion": "1 gravy spoon (25 ml)",
+    "carbs": 2
+  },
+  {
+    "food": "Gravy – low-fat",
+    "portion": "1 sauce spoon (25 ml)",
+    "carbs": 0
+  },
+  {
+    "food": "Gravy – regular",
+    "portion": "1 sauce spoon (25 ml)",
+    "carbs": 0
+  },
+  {
+    "food": "Gravy – sachet Knorr, without butter®",
+    "portion": "1 gravy spoon (25 ml)",
+    "carbs": 1
+  },
+  {
+    "food": "Gravy – sachet Maggi, without butter®",
+    "portion": "1 gravy spoon (25 ml)",
+    "carbs": 3
+  },
+  {
+    "food": "Cheese – 20+ fat",
+    "portion": "1 serving (20 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Cheese – 30+ fat",
+    "portion": "1 serving (20 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Cheese – 40+ fat",
+    "portion": "1 serving (20 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Cheese – 48+ fat",
+    "portion": "1 serving (20 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Cheese soufflé",
+    "portion": "1 piece (55 g)",
+    "carbs": 15
+  },
+  {
+    "food": "Cheese crackers",
+    "portion": "1 piece (5 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Turkey fillet",
+    "portion": "1 portion (100 g)",
+    "carbs": 3
+  },
+  {
+    "food": "Turkey fillet on bread",
+    "portion": "1 serving (15 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Kano snack",
+    "portion": "1 piece (50 g)",
+    "carbs": 30
+  },
+  {
+    "food": "Ready-made meals, average",
+    "portion": "1 portion (500 g)",
+    "carbs": 55
+  },
+  {
+    "food": "Kapitein koek® biscuit",
+    "portion": "1 bar (23 g)",
+    "carbs": 17
+  },
+  {
+    "food": "Marrowfat peas – can/jar",
+    "portion": "1 vegetable spoon (50 g)",
+    "carbs": 7
+  },
+  {
+    "food": "Marrowfat peas – dried",
+    "portion": "1 vegetable spoon (50 g)",
+    "carbs": 22
+  },
+  {
+    "food": "Marrowfat peas – cooked",
+    "portion": "1 vegetable spoon (50 g)",
+    "carbs": 9
+  },
+  {
+    "food": "Buttermilk",
+    "portion": "1 mug (250 ml)",
+    "carbs": 9
+  },
+  {
+    "food": "Buttermilk – with fruit",
+    "portion": "1 mug (250 ml)",
+    "carbs": 22
+  },
+  {
+    "food": "Buttermilk porridge, no sugar",
+    "portion": "1 bowl (150 ml)",
+    "carbs": 12
+  },
+  {
+    "food": "Chestnuts",
+    "portion": "1 handful (25 g)",
+    "carbs": 9
+  },
+  {
+    "food": "Chewing gum",
+    "portion": "1 piece (2 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Chewing gum – sugar-free",
+    "portion": "1 piece (2 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Cherries",
+    "portion": "1 bowl (200 g)",
+    "carbs": 26
+  },
+  {
+    "food": "Cherries – in syrup",
+    "portion": "1 bowl (100 g)",
+    "carbs": 19
+  },
+  {
+    "food": "Tomato ketchup",
+    "portion": "1 sauce spoon (25 ml)",
+    "carbs": 5
+  },
+  {
+    "food": "Soy sauce, salty (ketjap asin)",
+    "portion": "1 tablespoon (15 ml)",
+    "carbs": 8
+  },
+  {
+    "food": "Soy sauce, sweet (ketjap manis)",
+    "portion": "1 tablespoon (15 ml)",
+    "carbs": 8
+  },
+  {
+    "food": "Kibbeling (battered fish)",
+    "portion": "1 portion (145 g)",
+    "carbs": 3
+  },
+  {
+    "food": "Kidney beans",
+    "portion": "1 serving spoon (60 g)",
+    "carbs": 9
+  },
+  {
+    "food": "Chickpeas, cooked",
+    "portion": "1 serving spoon (35 g)",
+    "carbs": 5
+  },
+  {
+    "food": "Chicken cordon bleu",
+    "portion": "1 piece (100 g)",
+    "carbs": 5
+  },
+  {
+    "food": "Chicken burger",
+    "portion": "1 piece (110 g)",
+    "carbs": 11
+  },
+  {
+    "food": "Kipcorn (breaded chicken)",
+    "portion": "1 piece (90 g)",
+    "carbs": 15
+  },
+  {
+    "food": "Chicken breast – raw",
+    "portion": "1 piece (75 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Chicken leg – cooked",
+    "portion": "1 piece (160 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Chicken schnitzel – breaded",
+    "portion": "1 piece (100 g)",
+    "carbs": 10
+  },
+  {
+    "food": "KitKat®",
+    "portion": "1 finger (10 g)",
+    "carbs": 7
+  },
+  {
+    "food": "Kiwi",
+    "portion": "1 piece (75 g)",
+    "carbs": 9
+  },
+  {
+    "food": "Crispbread – dark",
+    "portion": "1 piece (10 g)",
+    "carbs": 6
+  },
+  {
+    "food": "Crispbread – light",
+    "portion": "1 piece (5 g)",
+    "carbs": 3
+  },
+  {
+    "food": "Crispbread – high fibre",
+    "portion": "1 piece (10 g)",
+    "carbs": 5
+  },
+  {
+    "food": "Frankfurter sausage",
+    "portion": "1 piece (10 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Frankfurter – lean",
+    "portion": "1 piece (20 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Cookie – allerhande",
+    "portion": "1 piece (10 g)",
+    "carbs": 6
+  },
+  {
+    "food": "Coffee with milk, no sugar",
+    "portion": "1 cup (125 ml)",
+    "carbs": 1
+  },
+  {
+    "food": "White coffee, no sugar",
+    "portion": "1 cup (125 ml)",
+    "carbs": 4
+  },
+  {
+    "food": "Coffee cake roll",
+    "portion": "1 piece (75 g)",
+    "carbs": 39
+  },
+  {
+    "food": "Coffee creamer – regular/semi",
+    "portion": "1 cup (8 ml)",
+    "carbs": 1
+  },
+  {
+    "food": "Coffee cream",
+    "portion": "1 cup (8 ml)",
+    "carbs": 0
+  },
+  {
+    "food": "Coffee creamer powder (whitener)",
+    "portion": "1 sachet (2 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Coconut",
+    "portion": "1 tablespoon (10 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Coconut bread",
+    "portion": "1 serving (20 g)",
+    "carbs": 12
+  },
+  {
+    "food": "Large coconut macaroon",
+    "portion": "1 piece (50 g)",
+    "carbs": 29
+  },
+  {
+    "food": "Coconut milk",
+    "portion": "1 mug (250 ml)",
+    "carbs": 7
+  },
+  {
+    "food": "Cucumber",
+    "portion": "1 bowl (115 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Cucumber spread",
+    "portion": "1 serving (15 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Rabbit – tame",
+    "portion": "1 piece (75 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Cabbage – cooked",
+    "portion": "1 vegetable spoon (50 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Cooking cream",
+    "portion": "1 tablespoon (10 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Cooking cream – light",
+    "portion": "1 tablespoon (10 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Kohlrabi – cooked",
+    "portion": "1 serving spoon (10 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Coalfish – fried/stewed",
+    "portion": "1 piece (120 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Snake beans",
+    "portion": "1 serving spoon (50 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Currants",
+    "portion": "1 tablespoon (10 g)",
+    "carbs": 8
+  },
+  {
+    "food": "Currant bun",
+    "portion": "1 piece (50 g)",
+    "carbs": 25
+  },
+  {
+    "food": "Currant bread",
+    "portion": "1 slice (35 g)",
+    "carbs": 19
+  },
+  {
+    "food": "Currant bread – with marzipan",
+    "portion": "1 slice (40 g)",
+    "carbs": 21
+  },
+  {
+    "food": "Prawn crackers",
+    "portion": "10 pieces (10 g)",
+    "carbs": 6
+  },
+  {
+    "food": "Croquette",
+    "portion": "1 piece (65 g)",
+    "carbs": 11
+  },
+  {
+    "food": "Croquette – oven-baked",
+    "portion": "1 piece (65 g)",
+    "carbs": 18
+  },
+  {
+    "food": "Gooseberries",
+    "portion": "1 bowl (125 g)",
+    "carbs": 11
+  },
+  {
+    "food": "Speculaas spice cookies",
+    "portion": "1 handful (10 g)",
+    "carbs": 7
+  },
+  {
+    "food": "Quark – semi, with fruit",
+    "portion": "1 bowl (150 ml)",
+    "carbs": 25
+  },
+  {
+    "food": "Quark – low-fat",
+    "portion": "1 bowl (150 ml)",
+    "carbs": 6
+  },
+  {
+    "food": "Quark – low-fat, with fruit",
+    "portion": "1 bowl (150 ml)",
+    "carbs": 17
+  },
+  {
+    "food": "Quark – Optimel®",
+    "portion": "1 bowl (150 ml)",
+    "carbs": 7
+  },
+  {
+    "food": "Quark, full-fat",
+    "portion": "1 bowl (150 ml)",
+    "carbs": 6
+  },
+  {
+    "food": "Cheesecake (quark)",
+    "portion": "1 slice (115 g)",
+    "carbs": 31
+  },
+  {
+    "food": "Lammetjespap (porridge), no sugar",
+    "portion": "1 plate (250 ml)",
+    "carbs": 22
+  },
+  {
+    "food": "Ladyfinger biscuits",
+    "portion": "1 piece (5 g)",
+    "carbs": 4
+  },
+  {
+    "food": "Lasagne with meat and sauce",
+    "portion": "1 piece (50 g)",
+    "carbs": 6
+  },
+  {
+    "food": "Battered fish fillet",
+    "portion": "1 piece (145 g)",
+    "carbs": 3
+  },
+  {
+    "food": "Liver, fried, no salt",
+    "portion": "1 piece (75 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Liver sausage on bread",
+    "portion": "1 serving (20 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Liga – Crunchy®, various flavours",
+    "portion": "1 piece (19 g)",
+    "carbs": 11
+  },
+  {
+    "food": "Liga – Evergreen®, apple/berries",
+    "portion": "1 piece (21 g)",
+    "carbs": 14
+  },
+  {
+    "food": "Liga – Evergreen® currant",
+    "portion": "1 piece (19 g)",
+    "carbs": 12
+  },
+  {
+    "food": "Liga – Milkbreak®",
+    "portion": "1 piece (20 g)",
+    "carbs": 12
+  },
+  {
+    "food": "Liga – Continue duo®",
+    "portion": "1 piece (15 g)",
+    "carbs": 10
+  },
+  {
+    "food": "Liqueur",
+    "portion": "1 shot glass (35 g)",
+    "carbs": 10
+  },
+  {
+    "food": "Fruit lemonade",
+    "portion": "1 glass (150 ml)",
+    "carbs": 18
+  },
+  {
+    "food": "Lemonade syrup",
+    "portion": "1 glass (35 ml)",
+    "carbs": 15
+  },
+  {
+    "food": "Lemonade syrup – light/sugar-free",
+    "portion": "1 glass (35 ml)",
+    "carbs": 0
+  },
+  {
+    "food": "Lentils – dried",
+    "portion": "1 serving spoon (70 g)",
+    "carbs": 30
+  },
+  {
+    "food": "Lentils – cooked",
+    "portion": "1 serving spoon (70 g)",
+    "carbs": 8
+  },
+  {
+    "food": "Spring roll",
+    "portion": "1 piece (150 g)",
+    "carbs": 28
+  },
+  {
+    "food": "Lolly",
+    "portion": "1 piece (10 g)",
+    "carbs": 10
+  },
+  {
+    "food": "Luxury white bread roll",
+    "portion": "1 piece (50 g)",
+    "carbs": 27
+  },
+  {
+    "food": "Lychees",
+    "portion": "1 piece (10 g)",
+    "carbs": 2
+  },
+  {
+    "food": "M&amp;M® with chocolate",
+    "portion": "1 mini bag (20 g)",
+    "carbs": 14
+  },
+  {
+    "food": "M&amp;M® with peanuts",
+    "portion": "1 bag (45 g)",
+    "carbs": 27
+  },
+  {
+    "food": "Macaroni – cooked",
+    "portion": "1 serving spoon (50 g)",
+    "carbs": 14
+  },
+  {
+    "food": "Macaroni – uncooked",
+    "portion": "50 g",
+    "carbs": 35
+  },
+  {
+    "food": "Macaroni – wholemeal, cooked",
+    "portion": "1 serving spoon (50 g)",
+    "carbs": 12
+  },
+  {
+    "food": "Madeira wine",
+    "portion": "1 tablespoon (10 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Macaroni – wholemeal, uncooked",
+    "portion": "1 vegetable spoon (50 g)",
+    "carbs": 32
+  },
+  {
+    "food": "Magnum ice cream",
+    "portion": "1 piece (95 g)",
+    "carbs": 28
+  },
+  {
+    "food": "Corn",
+    "portion": "1 vegetable spoon (50 g)",
+    "carbs": 6
+  },
+  {
+    "food": "Cornstarch (maizena)",
+    "portion": "1 tablespoon (5 g)",
+    "carbs": 4
+  },
+  {
+    "food": "Mackerel – steamed",
+    "portion": "1 serving (40 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Mackerel – smoked",
+    "portion": "1 serving (40 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Mandarin",
+    "portion": "1 piece (55 g)",
+    "carbs": 5
+  },
+  {
+    "food": "Mandarin – in syrup",
+    "portion": "1 bowl (125 g)",
+    "carbs": 18
+  },
+  {
+    "food": "Mango",
+    "portion": "½ (175 g)",
+    "carbs": 25
+  },
+  {
+    "food": "Margarine on bread",
+    "portion": "1 slice (5 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Margarine – diet",
+    "portion": "1 tablespoon",
+    "carbs": 0
+  },
+  {
+    "food": "Mars®",
+    "portion": "1 bar (60 g)",
+    "carbs": 42
+  },
+  {
+    "food": "Mars® – mini",
+    "portion": "1 piece (20 g)",
+    "carbs": 14
+  },
+  {
+    "food": "Marzipan",
+    "portion": "1 piece (25 g)",
+    "carbs": 16
+  },
+  {
+    "food": "Marshmallows",
+    "portion": "1 piece (5 g)",
+    "carbs": 4
+  },
+  {
+    "food": "Matze tea cracker",
+    "portion": "1 piece (10 g)",
+    "carbs": 8
+  },
+  {
+    "food": "Mayonnaise",
+    "portion": "1 tablespoon (20 ml)",
+    "carbs": 1
+  },
+  {
+    "food": "Mayonnaise, half-fat",
+    "portion": "1 tablespoon (15 ml)",
+    "carbs": 1
+  },
+  {
+    "food": "McDonald's – Big Mac",
+    "portion": "1 piece (210 g)",
+    "carbs": 41
+  },
+  {
+    "food": "McDonald's – Cheeseburger",
+    "portion": "1 piece (120 g)",
+    "carbs": 30
+  },
+  {
+    "food": "McDonald's – Fish Fillet",
+    "portion": "1 piece (145 g)",
+    "carbs": 36
+  },
+  {
+    "food": "McDonald's – French fries, small",
+    "portion": "1 portion (90 g)",
+    "carbs": 29
+  },
+  {
+    "food": "McDonald's – French fries, medium",
+    "portion": "1 portion (120 g)",
+    "carbs": 41
+  },
+  {
+    "food": "McDonald's – French fries, large",
+    "portion": "1 portion (155 g)",
+    "carbs": 58
+  },
+  {
+    "food": "McDonald's – chips sauce",
+    "portion": "1 pot (20 ml)",
+    "carbs": 3
+  },
+  {
+    "food": "McDonald's – Vegetable burger",
+    "portion": "1 piece (170 g)",
+    "carbs": 58
+  },
+  {
+    "food": "McDonald's – Hamburger",
+    "portion": "1 piece (105 g)",
+    "carbs": 30
+  },
+  {
+    "food": "McDonald's – McKroket",
+    "portion": "1 piece (160 g)",
+    "carbs": 57
+  },
+  {
+    "food": "McDonald's – McChicken",
+    "portion": "1 piece (185 g)",
+    "carbs": 43
+  },
+  {
+    "food": "McDonald's – McNuggets chicken, 6 pcs",
+    "portion": "6 pieces (220 g)",
+    "carbs": 19
+  },
+  {
+    "food": "McDonald's – Quarter Pounder with cheese",
+    "portion": "1 piece (205 g)",
+    "carbs": 36
+  },
+  {
+    "food": "Milk – semi-skimmed",
+    "portion": "1 mug (250 ml)",
+    "carbs": 12
+  },
+  {
+    "food": "Milk – skimmed",
+    "portion": "1 mug (250 ml)",
+    "carbs": 12
+  },
+  {
+    "food": "Milk – full-fat",
+    "portion": "1 mug (250 ml)",
+    "carbs": 11
+  },
+  {
+    "food": "Milk – 0% fat",
+    "portion": "1 mug (250 ml)",
+    "carbs": 12
+  },
+  {
+    "food": "Melon – galia",
+    "portion": "1 slice (120 g)",
+    "carbs": 7
+  },
+  {
+    "food": "Melon – sugar",
+    "portion": "1 slice (120 g)",
+    "carbs": 8
+  },
+  {
+    "food": "Melon – watermelon",
+    "portion": "1 slice (300 g)",
+    "carbs": 24
+  },
+  {
+    "food": "Marrow bone pastry",
+    "portion": "1 piece (30 g)",
+    "carbs": 19
+  },
+  {
+    "food": "Mie noodles (cooked)",
+    "portion": "1 serving spoon (50 g)",
+    "carbs": 14
+  },
+  {
+    "food": "Rice noodles – cooked",
+    "portion": "1 serving spoon (50 g)",
+    "carbs": 18
+  },
+  {
+    "food": "Milk &amp; fruit®",
+    "portion": "1 mug (250 ml)",
+    "carbs": 33
+  },
+  {
+    "food": "Milkshake (with sugar)",
+    "portion": "1 mug (250 ml)",
+    "carbs": 29
+  },
+  {
+    "food": "Milky Way® – large",
+    "portion": "1 piece (25 g)",
+    "carbs": 18
+  },
+  {
+    "food": "Milky Way® – mini",
+    "portion": "1 piece (15 g)",
+    "carbs": 11
+  },
+  {
+    "food": "Mineola (citrus fruit)",
+    "portion": "1 piece (115 g)",
+    "carbs": 15
+  },
+  {
+    "food": "Mineral water",
+    "portion": "1 glass (200 ml)",
+    "carbs": 0
+  },
+  {
+    "food": "Minestrone soup",
+    "portion": "1 cup (250 ml)",
+    "carbs": 6
+  },
+  {
+    "food": "Miso soy paste",
+    "portion": "1 teaspoon (5 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Mocha cream cake",
+    "portion": "1 slice (100 g)",
+    "carbs": 38
+  },
+  {
+    "food": "Mon Choutaart",
+    "portion": "1 slice (100 g)",
+    "carbs": 33
+  },
+  {
+    "food": "Cream puff (moorkop)",
+    "portion": "1 piece (65 g)",
+    "carbs": 12
+  },
+  {
+    "food": "Mussels – fried",
+    "portion": "1 piece (5 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Mussels – cooked",
+    "portion": "1 piece (3 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Mustard",
+    "portion": "1 teaspoon (5 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Moussaka",
+    "portion": "1 serving spoon (50 g)",
+    "carbs": 4
+  },
+  {
+    "food": "Muesli – farmhouse",
+    "portion": "1 tablespoon (10 g)",
+    "carbs": 7
+  },
+  {
+    "food": "Muesli – crunchy",
+    "portion": "1 tablespoon (10 g)",
+    "carbs": 7
+  },
+  {
+    "food": "Muesli – crunchy with chocolate",
+    "portion": "1 tablespoon (10 g)",
+    "carbs": 6
+  },
+  {
+    "food": "Muesli – crunchy with nuts",
+    "portion": "1 tablespoon (10 g)",
+    "carbs": 6
+  },
+  {
+    "food": "Muesli bar",
+    "portion": "1 piece (25 g)",
+    "carbs": 13
+  },
+  {
+    "food": "Muesli bar with chocolate",
+    "portion": "1 piece (20 g)",
+    "carbs": 11
+  },
+  {
+    "food": "Muisjes (aniseed comfits) on bread",
+    "portion": "1 serving (15 g)",
+    "carbs": 15
+  },
+  {
+    "food": "Nasi goreng",
+    "portion": "1 vegetable spoon (50 g)",
+    "carbs": 13
+  },
+  {
+    "food": "Nasi ball",
+    "portion": "1 piece (85 g)",
+    "carbs": 26
+  },
+  {
+    "food": "Nectarine",
+    "portion": "1 piece (90 g)",
+    "carbs": 6
+  },
+  {
+    "food": "Nibbits®",
+    "portion": "1 handful (10 g)",
+    "carbs": 7
+  },
+  {
+    "food": "Kidney – lamb, beef, pork",
+    "portion": "1 portion (80 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Noodles, without sauce",
+    "portion": "1 serving spoon (50 g)",
+    "carbs": 14
+  },
+  {
+    "food": "Mixed nuts, cocktail",
+    "portion": "1 handful (25 g)",
+    "carbs": 11
+  },
+  {
+    "food": "Mixed nuts, unsalted",
+    "portion": "1 handful (25 g)",
+    "carbs": 4
+  },
+  {
+    "food": "Nougat",
+    "portion": "1 piece (10 g)",
+    "carbs": 7
+  },
+  {
+    "food": "Nuts® – large",
+    "portion": "1 piece (50 g)",
+    "carbs": 31
+  },
+  {
+    "food": "Nuts® – mini",
+    "portion": "1 piece (15 g)",
+    "carbs": 9
+  },
+  {
+    "food": "Oysters",
+    "portion": "1 piece (10 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Okra, raw",
+    "portion": "1 piece (10 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Oil – all types",
+    "portion": "1 tablespoon (10 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Oliebollen (Dutch doughnut balls)",
+    "portion": "1 piece (65 g)",
+    "carbs": 27
+  },
+  {
+    "food": "Olives",
+    "portion": "5 pieces (10 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Omelette from 1 egg",
+    "portion": "1 piece (50 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Spiced cake (ontbijtkoek)",
+    "portion": "1 slice (25 g)",
+    "carbs": 17
+  },
+  {
+    "food": "Spiced cake, less sugar",
+    "portion": "1 slice (25 g)",
+    "carbs": 14
+  },
+  {
+    "food": "Spiced cake with nuts",
+    "portion": "1 slice (25 g)",
+    "carbs": 15
+  },
+  {
+    "food": "Spiced cake with raisins",
+    "portion": "1 slice (25 g)",
+    "carbs": 18
+  },
+  {
+    "food": "Spiced cake with fruit",
+    "portion": "1 slice (25 g)",
+    "carbs": 18
+  },
+  {
+    "food": "Wholemeal spiced cake",
+    "portion": "1 slice (20 g)",
+    "carbs": 14
+  },
+  {
+    "food": "Snelle Jelle spiced cake",
+    "portion": "1 portion (70 g)",
+    "carbs": 49
+  },
+  {
+    "food": "Snelle Jelle spiced cake, less sugar",
+    "portion": "1 portion (50 g)",
+    "carbs": 28
+  },
+  {
+    "food": "Breakfast bacon",
+    "portion": "1 serving (15 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Orange cake, decorated",
+    "portion": "1 piece (100 g)",
+    "carbs": 49
+  },
+  {
+    "food": "Beef tenderloin – cooked",
+    "portion": "1 portion (80 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Salami sausage",
+    "portion": "1 serving (20 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Oven fries",
+    "portion": "1 serving spoon (50 g)",
+    "carbs": 23
+  },
+  {
+    "food": "Horse meat",
+    "portion": "1 portion (80 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Paella",
+    "portion": "1 potato spoon (50 g)",
+    "carbs": 6
+  },
+  {
+    "food": "Pak choi – cooked",
+    "portion": "1 serving spoon (60 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Pak choi – raw",
+    "portion": "1 bowl (35 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Eel on toast",
+    "portion": "1 toast (10 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Eel sausage on bread",
+    "portion": "1 slice (15 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Breadcrumbs",
+    "portion": "1 tablespoon (6 g)",
+    "carbs": 4
+  },
+  {
+    "food": "Pangasius, cooked",
+    "portion": "1 piece (100 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Pangsit (wonton)",
+    "portion": "1 piece (55 g)",
+    "carbs": 5
+  },
+  {
+    "food": "Pancake",
+    "portion": "1 piece (70 g)",
+    "carbs": 20
+  },
+  {
+    "food": "Crêpe",
+    "portion": "1 piece (50 g)",
+    "carbs": 11
+  },
+  {
+    "food": "Restaurant pancake",
+    "portion": "1 piece (200 g)",
+    "carbs": 50
+  },
+  {
+    "food": "Bambix porridge, no sugar®",
+    "portion": "1 plate (250 ml)",
+    "carbs": 24
+  },
+  {
+    "food": "Brinta porridge, no sugar®",
+    "portion": "1 plate (250 ml)",
+    "carbs": 38
+  },
+  {
+    "food": "Groat porridge",
+    "portion": "1 plate (250 ml)",
+    "carbs": 18
+  },
+  {
+    "food": "Semolina porridge",
+    "portion": "1 plate (250 ml)",
+    "carbs": 35
+  },
+  {
+    "food": "Oat porridge",
+    "portion": "1 plate (250 ml)",
+    "carbs": 20
+  },
+  {
+    "food": "Buttermilk porridge, ready-made",
+    "portion": "1 plate (250 ml)",
+    "carbs": 20
+  },
+  {
+    "food": "Rice porridge, ready-made",
+    "portion": "1 plate (250 ml)",
+    "carbs": 28
+  },
+  {
+    "food": "Papaya",
+    "portion": "1 bowl (150 g)",
+    "carbs": 12
+  },
+  {
+    "food": "Bell pepper – yellow, cooked",
+    "portion": "1 piece (65 g)",
+    "carbs": 3
+  },
+  {
+    "food": "Bell pepper – green, cooked",
+    "portion": "1 piece (65 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Bell pepper – red, cooked",
+    "portion": "1 piece (65 g)",
+    "carbs": 3
+  },
+  {
+    "food": "Bell pepper – yellow, raw",
+    "portion": "1 piece (85 g)",
+    "carbs": 3
+  },
+  {
+    "food": "Bell pepper – green, raw",
+    "portion": "1 piece (85 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Bell pepper – red, raw",
+    "portion": "1 piece (85 g)",
+    "carbs": 4
+  },
+  {
+    "food": "Brazil nuts",
+    "portion": "6 pieces (20 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Pearl barley",
+    "portion": "1 tablespoon (5 g)",
+    "carbs": 3
+  },
+  {
+    "food": "Passion fruit",
+    "portion": "1 piece (15 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Pasta, without sauce",
+    "portion": "1 serving spoon (50 g)",
+    "carbs": 14
+  },
+  {
+    "food": "Wholemeal pasta, without sauce",
+    "portion": "1 serving spoon (50 g)",
+    "carbs": 12
+  },
+  {
+    "food": "Pastry shell (vol-au-vent)",
+    "portion": "1 piece (30 g)",
+    "carbs": 13
+  },
+  {
+    "food": "Vol-au-vent – meat ragout",
+    "portion": "1 piece (100 g)",
+    "carbs": 14
+  },
+  {
+    "food": "Pecan nuts",
+    "portion": "10 halves (20 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Chips with mayonnaise",
+    "portion": "1 bag (175 g)",
+    "carbs": 58
+  },
+  {
+    "food": "Chips with ketchup",
+    "portion": "1 bag (175 g)",
+    "carbs": 62
+  },
+  {
+    "food": "French fries",
+    "portion": "1 serving spoon (50 g)",
+    "carbs": 19
+  },
+  {
+    "food": "French fries, large portion",
+    "portion": "1 box (150 g)",
+    "carbs": 57
+  },
+  {
+    "food": "Pâté on bread",
+    "portion": "1 slice (15 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Paturain® on toast",
+    "portion": "1 toast (10 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Pear",
+    "portion": "1 piece (130 g)",
+    "carbs": 16
+  },
+  {
+    "food": "Pickled meat",
+    "portion": "1 serving (15 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Pencee pastry",
+    "portion": "1 piece (50 g)",
+    "carbs": 30
+  },
+  {
+    "food": "Penne pasta",
+    "portion": "1 serving spoon (50 g)",
+    "carbs": 14
+  },
+  {
+    "food": "Penny waffle",
+    "portion": "1 piece (25 g)",
+    "carbs": 17
+  },
+  {
+    "food": "Peppermint sweet",
+    "portion": "1 piece (3 g)",
+    "carbs": 3
+  },
+  {
+    "food": "Pepernoten (spice nuts)",
+    "portion": "3 pieces (9 g)",
+    "carbs": 6
+  },
+  {
+    "food": "Pears – in syrup",
+    "portion": "1 bowl (125 g)",
+    "carbs": 18
+  },
+  {
+    "food": "Pear juice",
+    "portion": "1 glass (200 ml)",
+    "carbs": 17
+  },
+  {
+    "food": "Pear syrup on bread",
+    "portion": "1 slice (15 g)",
+    "carbs": 8
+  },
+  {
+    "food": "Peach",
+    "portion": "1 piece (110 g)",
+    "carbs": 9
+  },
+  {
+    "food": "Peaches – in syrup",
+    "portion": "1 bowl (125 g)",
+    "carbs": 18
+  },
+  {
+    "food": "Pesto",
+    "portion": "1 tablespoon (20 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Petitfour (small pastry)",
+    "portion": "1 large piece (50 g)",
+    "carbs": 19
+  },
+  {
+    "food": "Mangetout – cooked",
+    "portion": "1 serving spoon (40 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Piccalilli",
+    "portion": "1 sauce spoon (25 ml)",
+    "carbs": 2
+  },
+  {
+    "food": "Pine nuts",
+    "portion": "1 tablespoon (15 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Dry roasted peanuts",
+    "portion": "1 tablespoon (20 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Peanuts – salted/unsalted",
+    "portion": "1 handful (20 g)",
+    "carbs": 3
+  },
+  {
+    "food": "Peanut butter",
+    "portion": "1 serving (15 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Peanut butter light",
+    "portion": "1 serving (15 g)",
+    "carbs": 4
+  },
+  {
+    "food": "Peanut butter with nuts",
+    "portion": "1 serving (15 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Peanut sauce",
+    "portion": "1 sauce spoon (25 ml)",
+    "carbs": 6
+  },
+  {
+    "food": "Pistachio nuts – shelled",
+    "portion": "10 pieces (10 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Brown bread roll (pistolet)",
+    "portion": "1 piece (50 g)",
+    "carbs": 21
+  },
+  {
+    "food": "White bread roll (pistolet)",
+    "portion": "1 piece (50 g)",
+    "carbs": 24
+  },
+  {
+    "food": "Pitta bread",
+    "portion": "1 piece (45 g)",
+    "carbs": 23
+  },
+  {
+    "food": "Pizza Hawaiian",
+    "portion": "1 piece (350 g)",
+    "carbs": 95
+  },
+  {
+    "food": "Pizza with cheese and vegetables",
+    "portion": "1 piece (350 g)",
+    "carbs": 84
+  },
+  {
+    "food": "Pizza with cheese and tomato",
+    "portion": "1 piece (350 g)",
+    "carbs": 84
+  },
+  {
+    "food": "Pizza with fish",
+    "portion": "1 piece (450 g)",
+    "carbs": 98
+  },
+  {
+    "food": "Pizza with meat/chicken",
+    "portion": "1 piece (350 g)",
+    "carbs": 87
+  },
+  {
+    "food": "Pizza – mini",
+    "portion": "1 piece (100 g)",
+    "carbs": 25
+  },
+  {
+    "food": "Icing sugar",
+    "portion": "1 tablespoon (15 g)",
+    "carbs": 15
+  },
+  {
+    "food": "Poesta sauce",
+    "portion": "1 sauce spoon (25 g)",
+    "carbs": 7
+  },
+  {
+    "food": "Poffertjes with sugar and butter",
+    "portion": "19 pieces (190 g)",
+    "carbs": 64
+  },
+  {
+    "food": "Poffertjes without sugar and butter",
+    "portion": "19 pieces (190 g)",
+    "carbs": 55
+  },
+  {
+    "food": "Pumpkin, cooked/raw",
+    "portion": "1 tablespoon (30 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Gurnard, cooked",
+    "portion": "1 piece (120 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Popcorn",
+    "portion": "1 handful (10 g)",
+    "carbs": 7
+  },
+  {
+    "food": "Leek, cooked",
+    "portion": "1 serving spoon (80 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Plum",
+    "portion": "1 piece (40 g)",
+    "carbs": 4
+  },
+  {
+    "food": "Prunes – dried",
+    "portion": "10 pieces (50 g)",
+    "carbs": 22
+  },
+  {
+    "food": "Plums – in syrup",
+    "portion": "1 piece (125 g)",
+    "carbs": 19
+  },
+  {
+    "food": "Pudding – chocolate",
+    "portion": "1 bowl (150 ml)",
+    "carbs": 30
+  },
+  {
+    "food": "Pudding – semolina with fruit juice",
+    "portion": "1 bowl (150 ml)",
+    "carbs": 35
+  },
+  {
+    "food": "Pudding – vanilla",
+    "portion": "1 bowl (150 ml)",
+    "carbs": 29
+  },
+  {
+    "food": "Pudding – sugar-free",
+    "portion": "1 bowl (150 ml)",
+    "carbs": 14
+  },
+  {
+    "food": "Pudding bread roll",
+    "portion": "1 piece (100 g)",
+    "carbs": 38
+  },
+  {
+    "food": "Quiche",
+    "portion": "1 mini (300 g)",
+    "carbs": 52
+  },
+  {
+    "food": "Quorn fillet (vegetarian)®",
+    "portion": "1 piece (100 g)",
+    "carbs": 17
+  },
+  {
+    "food": "Turnip greens – cooked",
+    "portion": "1 serving spoon (60 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Turnip greens – raw",
+    "portion": "1 bowl (35 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Rhubarb compote – with sugar",
+    "portion": "1 bowl (200 g)",
+    "carbs": 29
+  },
+  {
+    "food": "Radish",
+    "portion": "1 piece (10 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Ragout – with meat",
+    "portion": "1 serving spoon (50 ml)",
+    "carbs": 2
+  },
+  {
+    "food": "Raisin Bran, Kellogg's®",
+    "portion": "1 tablespoon (5 g)",
+    "carbs": 3
+  },
+  {
+    "food": "Rambol® on toast",
+    "portion": "1 toast (15 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Rocket ice lolly",
+    "portion": "1 piece (55 g)",
+    "carbs": 12
+  },
+  {
+    "food": "Leafy raw vegetables without dressing",
+    "portion": "1 bowl (35 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Firm raw vegetables without dressing",
+    "portion": "1 bowl (70 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Ravioli",
+    "portion": "1 serving spoon (50 g)",
+    "carbs": 6
+  },
+  {
+    "food": "Red Bull®",
+    "portion": "1 can (250 ml)",
+    "carbs": 28
+  },
+  {
+    "food": "Red Bull® Light",
+    "portion": "1 can (250 ml)",
+    "carbs": 0
+  },
+  {
+    "food": "Venison",
+    "portion": "1 piece (80 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Radish (white)",
+    "portion": "1 tablespoon (15 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Lard",
+    "portion": "1 teaspoon (5 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Rice Krispies",
+    "portion": "1 tablespoon (5 g)",
+    "carbs": 4
+  },
+  {
+    "food": "Rice – cooked",
+    "portion": "1 serving spoon (55 g)",
+    "carbs": 18
+  },
+  {
+    "food": "Rice – uncooked",
+    "portion": "50 g",
+    "carbs": 39
+  },
+  {
+    "food": "Brown rice – cooked",
+    "portion": "1 serving spoon (60 g)",
+    "carbs": 16
+  },
+  {
+    "food": "Rice flour",
+    "portion": "1 tablespoon (9 g)",
+    "carbs": 7
+  },
+  {
+    "food": "Rice pudding, no sugar",
+    "portion": "1 bowl (150 ml)",
+    "carbs": 17
+  },
+  {
+    "food": "Rice pie (vlaai)",
+    "portion": "1 slice (85 g)",
+    "carbs": 29
+  },
+  {
+    "food": "Rice cake",
+    "portion": "1 piece (5 g)",
+    "carbs": 4
+  },
+  {
+    "food": "Rivella light®",
+    "portion": "1 long drink glass (250 g)",
+    "carbs": 3
+  },
+  {
+    "food": "Redcurrants",
+    "portion": "1 bowl (100 g)",
+    "carbs": 5
+  },
+  {
+    "food": "Red cabbage",
+    "portion": "1 serving spoon (45 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Rollmop herring",
+    "portion": "1 piece (75 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Rondo pastry",
+    "portion": "1 piece (50 g)",
+    "carbs": 30
+  },
+  {
+    "food": "Smoked beef on bread",
+    "portion": "1 slice (10 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Whipped cream from can",
+    "portion": "1 tablespoon (10 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Sour cream",
+    "portion": "1 tablespoon (20 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Unsalted butter",
+    "portion": "1 tablespoon (5 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Regular ice cream",
+    "portion": "1 scoop (50 g)",
+    "carbs": 19
+  },
+  {
+    "food": "Ice cream – sugar-free",
+    "portion": "1 cup (50 g)",
+    "carbs": 6
+  },
+  {
+    "food": "Roosvicee (cordial syrup)",
+    "portion": "per glass (20 ml)",
+    "carbs": 11
+  },
+  {
+    "food": "Roosvicee 50/50, various flavours",
+    "portion": "1 glass (200 ml)",
+    "carbs": 14
+  },
+  {
+    "food": "Roquefort on toast",
+    "portion": "1 toast (15 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Roast beef",
+    "portion": "1 serving (15 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Rösti – prepared without fat",
+    "portion": "1 serving spoon (50 g)",
+    "carbs": 11
+  },
+  {
+    "food": "Roti, unfilled",
+    "portion": "1 piece (85 g)",
+    "carbs": 43
+  },
+  {
+    "food": "Raisins",
+    "portion": "1 tablespoon (10 g)",
+    "carbs": 8
+  },
+  {
+    "food": "Raisin bread",
+    "portion": "1 slice (35 g)",
+    "carbs": 18
+  },
+  {
+    "food": "Raisin bread – with marzipan",
+    "portion": "1 slice (40 g)",
+    "carbs": 21
+  },
+  {
+    "food": "Beef steak",
+    "portion": "1 portion (80 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Beef liver",
+    "portion": "1 portion (80 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Beef shin",
+    "portion": "1 portion (80 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Beef ribs",
+    "portion": "1 portion (75 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Beef roll",
+    "portion": "1 portion (80 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Beef chuck steak",
+    "portion": "1 portion (60 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Egg salad on bread",
+    "portion": "1 slice (30 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Prawn salad on bread",
+    "portion": "1 slice (30 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Russian salad",
+    "portion": "1 serving spoon (50 g)",
+    "carbs": 7
+  },
+  {
+    "food": "Chicken/curry salad on bread",
+    "portion": "1 slice (30 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Chicken satay salad on bread",
+    "portion": "1 slice (30 g)",
+    "carbs": 5
+  },
+  {
+    "food": "Cucumber salad on bread",
+    "portion": "1 slice (30 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Crab salad on bread",
+    "portion": "1 slice (30 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Celery salad on bread",
+    "portion": "1 slice (30 g)",
+    "carbs": 3
+  },
+  {
+    "food": "Fish/tuna/salmon salad on bread",
+    "portion": "1 slice (30 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Sambal oelek",
+    "portion": "1 teaspoon (3 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Sandwich spread",
+    "portion": "1 serving (15 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Coconut cream (solid)",
+    "portion": "1 piece (10 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Sardines can (in oil)",
+    "portion": "1 serving (30 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Chicken satay with sauce",
+    "portion": "1 skewer (50 g)",
+    "carbs": 4
+  },
+  {
+    "food": "Pork satay with sauce",
+    "portion": "1 skewer (50 g)",
+    "carbs": 3
+  },
+  {
+    "food": "Satay sauce",
+    "portion": "1 sauce spoon (25 ml)",
+    "carbs": 6
+  },
+  {
+    "food": "Sausage",
+    "portion": "1 piece (90 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Sausage roll",
+    "portion": "1 piece (70 g)",
+    "carbs": 23
+  },
+  {
+    "food": "Sauce – barbecue",
+    "portion": "1 sauce spoon (25 ml)",
+    "carbs": 6
+  },
+  {
+    "food": "Sauce – bolognese (with meat, jar)",
+    "portion": "1 sauce spoon (25 ml)",
+    "carbs": 2
+  },
+  {
+    "food": "Sauce – Chicken Tonight®",
+    "portion": "1 sauce spoon (25 ml)",
+    "carbs": 3
+  },
+  {
+    "food": "Sauce – chilli",
+    "portion": "1 sauce spoon (25 ml)",
+    "carbs": 7
+  },
+  {
+    "food": "Sauce – chocolate",
+    "portion": "1 sauce spoon (25 ml)",
+    "carbs": 14
+  },
+  {
+    "food": "Sauce – cocktail",
+    "portion": "1 sauce spoon (25 ml)",
+    "carbs": 3
+  },
+  {
+    "food": "Sauce – curry",
+    "portion": "1 sauce spoon (25 ml)",
+    "carbs": 6
+  },
+  {
+    "food": "Sauce – dip",
+    "portion": "1 sauce spoon (25 ml)",
+    "carbs": 3
+  },
+  {
+    "food": "Sauce – chips (25% oil)",
+    "portion": "1 sauce spoon (25 ml)",
+    "carbs": 3
+  },
+  {
+    "food": "Sauce – vegetable from packet",
+    "portion": "1 sauce spoon (25 ml)",
+    "carbs": 2
+  },
+  {
+    "food": "Sauce – ham/cheese",
+    "portion": "1 sauce spoon (25 ml)",
+    "carbs": 2
+  },
+  {
+    "food": "Sauce – cheese",
+    "portion": "1 sauce spoon (25 ml)",
+    "carbs": 2
+  },
+  {
+    "food": "Sauce – garlic",
+    "portion": "1 sauce spoon (25 ml)",
+    "carbs": 3
+  },
+  {
+    "food": "Sauce – mustard",
+    "portion": "1 sauce spoon (25 ml)",
+    "carbs": 3
+  },
+  {
+    "food": "Sauce – oriental",
+    "portion": "1 sauce spoon (25 ml)",
+    "carbs": 7
+  },
+  {
+    "food": "Sauce – Poesta",
+    "portion": "1 sauce spoon (25 ml)",
+    "carbs": 7
+  },
+  {
+    "food": "Sauce – cream",
+    "portion": "1 sauce spoon (25 ml)",
+    "carbs": 2
+  },
+  {
+    "food": "Sauce – salsa",
+    "portion": "1 sauce spoon (25 ml)",
+    "carbs": 3
+  },
+  {
+    "food": "Sauce – satay",
+    "portion": "1 sauce spoon (25 ml)",
+    "carbs": 6
+  },
+  {
+    "food": "Sauce – shashlik",
+    "portion": "1 sauce spoon (25 ml)",
+    "carbs": 7
+  },
+  {
+    "food": "Sauce – salad dressing (25% oil)",
+    "portion": "1 sauce spoon (20 ml)",
+    "carbs": 2
+  },
+  {
+    "food": "Sauce – salad dressing (40% oil)",
+    "portion": "1 sauce spoon (25 ml)",
+    "carbs": 2
+  },
+  {
+    "food": "Sauce – salad dressing (no oil)",
+    "portion": "1 sauce spoon (25 ml)",
+    "carbs": 2
+  },
+  {
+    "food": "Sauce – Stroganoff",
+    "portion": "1 sauce spoon (25 ml)",
+    "carbs": 2
+  },
+  {
+    "food": "Sauce – tomato",
+    "portion": "1 sauce spoon (25 ml)",
+    "carbs": 2
+  },
+  {
+    "food": "Sauce – sweet &amp; sour",
+    "portion": "1 sauce spoon (25 ml)",
+    "carbs": 2
+  },
+  {
+    "food": "Mutton/lamb",
+    "portion": "1 portion (75 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Plaice – fried/stewed",
+    "portion": "1 portion (120 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Scoop ice cream",
+    "portion": "1 scoop (50 g)",
+    "carbs": 13
+  },
+  {
+    "food": "Schnitzel – breaded",
+    "portion": "1 piece (150 g)",
+    "carbs": 9
+  },
+  {
+    "food": "Schnitzel – plain",
+    "portion": "1 piece (100 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Schnitzel – chicken, breaded",
+    "portion": "1 piece (100 g)",
+    "carbs": 10
+  },
+  {
+    "food": "Plaice, fried",
+    "portion": "1 portion (120 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Plaice, boiled",
+    "portion": "1 portion (120 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Meringue",
+    "portion": "1 piece (5 g)",
+    "carbs": 5
+  },
+  {
+    "food": "Scone",
+    "portion": "1 piece (50 g)",
+    "carbs": 21
+  },
+  {
+    "food": "Seitan",
+    "portion": "1 portion (75 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Sesame paste (tahini)",
+    "portion": "1 tablespoon (15 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Sesame seeds",
+    "portion": "1 tablespoon (10 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Seven-Up",
+    "portion": "1 glass (225 ml)",
+    "carbs": 24
+  },
+  {
+    "food": "Shoarma bread",
+    "portion": "1 piece (45 g)",
+    "carbs": 22
+  },
+  {
+    "food": "Shoarma meat",
+    "portion": "1 portion (70 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Orange – eating",
+    "portion": "1 piece (170 g)",
+    "carbs": 13
+  },
+  {
+    "food": "Orange – juicing",
+    "portion": "1 piece (120 g)",
+    "carbs": 9
+  },
+  {
+    "food": "Orange juice",
+    "portion": "1 glass (200 ml)",
+    "carbs": 19
+  },
+  {
+    "food": "Orange squash/soda",
+    "portion": "1 glass (200 ml)",
+    "carbs": 20
+  },
+  {
+    "food": "Orange soda – light",
+    "portion": "1 glass (200 ml)",
+    "carbs": 1
+  },
+  {
+    "food": "Lemonade syrup",
+    "portion": "per glass (200 ml)",
+    "carbs": 18
+  },
+  {
+    "food": "Lemonade syrup, sugar-free",
+    "portion": "per glass (200 ml)",
+    "carbs": 0
+  },
+  {
+    "food": "Whipped cream – with sugar",
+    "portion": "1 tablespoon (10 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Whipped cream – from aerosol",
+    "portion": "1 tablespoon (10 g)",
+    "carbs": 3
+  },
+  {
+    "food": "Whipping cream – unwhipped",
+    "portion": "1 tablespoon (10 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Large cream puff",
+    "portion": "1 piece (60 g)",
+    "carbs": 9
+  },
+  {
+    "food": "Small cream puff",
+    "portion": "1 piece (15 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Cream cake (slagroomtaart)",
+    "portion": "1 slice (100 g)",
+    "carbs": 29
+  },
+  {
+    "food": "Cream custard",
+    "portion": "1 bowl (150 g)",
+    "carbs": 22
+  },
+  {
+    "food": "Snails",
+    "portion": "1 piece (5 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Slankroom (low-fat cream)",
+    "portion": "1 tablespoon (10 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Slavink (meat in bacon)",
+    "portion": "1 piece (80 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Slimpie lemonade",
+    "portion": "1 glass (200 ml)",
+    "carbs": 1
+  },
+  {
+    "food": "Slimpie candy",
+    "portion": "1 piece (5 g)",
+    "carbs": 4
+  },
+  {
+    "food": "Smac® meat spread",
+    "portion": "1 serving (20 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Smack's Kellogg's®",
+    "portion": "1 tablespoon (5 g)",
+    "carbs": 4
+  },
+  {
+    "food": "Smarties®",
+    "portion": "1 box (15 g)",
+    "carbs": 10
+  },
+  {
+    "food": "Processed cheese – 20+ fat",
+    "portion": "1 serving (15 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Processed cheese – 40+ fat",
+    "portion": "1 serving (15 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Processed cheese – 48+ fat",
+    "portion": "1 serving (15 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Liver pâté (smear)",
+    "portion": "1 serving (20 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Lean pâté",
+    "portion": "1 serving (20 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Smoothie – fruit",
+    "portion": "1 long drink glass (250 ml)",
+    "carbs": 30
+  },
+  {
+    "food": "Smoothie – fruit and dairy",
+    "portion": "1 long drink glass (250 ml)",
+    "carbs": 26
+  },
+  {
+    "food": "Snack cups",
+    "portion": "1 piece (5 g)",
+    "carbs": 4
+  },
+  {
+    "food": "Snickers®",
+    "portion": "1 piece (60 g)",
+    "carbs": 33
+  },
+  {
+    "food": "Snickers® – mini",
+    "portion": "1 piece (20 g)",
+    "carbs": 11
+  },
+  {
+    "food": "French/string beans – cooked",
+    "portion": "1 serving spoon (55 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Snijworst (sliced sausage)",
+    "portion": "1 serving (15 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Soup – vegetable, thickened",
+    "portion": "1 cup (250 ml)",
+    "carbs": 6
+  },
+  {
+    "food": "Soup – clear",
+    "portion": "1 cup (250 ml)",
+    "carbs": 2
+  },
+  {
+    "food": "Soup – clear with vermicelli",
+    "portion": "1 cup (250 ml)",
+    "carbs": 6
+  },
+  {
+    "food": "Soup – legumes",
+    "portion": "1 cup (250 ml)",
+    "carbs": 18
+  },
+  {
+    "food": "Soup sticks",
+    "portion": "1 piece (5 g)",
+    "carbs": 4
+  },
+  {
+    "food": "Soft-serve ice cream",
+    "portion": "1 piece (70 g)",
+    "carbs": 18
+  },
+  {
+    "food": "Soy beans, cooked",
+    "portion": "1 vegetable spoon (55 g)",
+    "carbs": 5
+  },
+  {
+    "food": "Soy dessert – various flavours",
+    "portion": "1 bowl (150 g)",
+    "carbs": 21
+  },
+  {
+    "food": "Soy milk",
+    "portion": "1 mug (250 ml)",
+    "carbs": 1
+  },
+  {
+    "food": "Soy milk – light",
+    "portion": "1 mug (250 ml)",
+    "carbs": 5
+  },
+  {
+    "food": "Soy pasta, miso",
+    "portion": "1 teaspoon (5 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Soy yoghurt",
+    "portion": "1 bowl (150 g)",
+    "carbs": 15
+  },
+  {
+    "food": "Sorbet",
+    "portion": "1 portion (225 g)",
+    "carbs": 58
+  },
+  {
+    "food": "Spa &amp; Fruit®",
+    "portion": "1 glass (200 ml)",
+    "carbs": 19
+  },
+  {
+    "food": "Spa &amp; Fruit light®",
+    "portion": "1 glass (200 ml)",
+    "carbs": 3
+  },
+  {
+    "food": "Spaghetti – cooked",
+    "portion": "1 serving spoon (50 g)",
+    "carbs": 14
+  },
+  {
+    "food": "Spaghetti – uncooked",
+    "portion": "50 g",
+    "carbs": 35
+  },
+  {
+    "food": "Spaghetti, wholemeal – cooked",
+    "portion": "1 serving spoon (50 g)",
+    "carbs": 12
+  },
+  {
+    "food": "Spaghetti, wholemeal – uncooked",
+    "portion": "50 g",
+    "carbs": 32
+  },
+  {
+    "food": "Spare ribs, boneless",
+    "portion": "1 piece (85 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Speculaas – filled",
+    "portion": "1 block (30 g)",
+    "carbs": 16
+  },
+  {
+    "food": "Speculaas biscuit",
+    "portion": "1 piece (10 g)",
+    "carbs": 7
+  },
+  {
+    "food": "Speculaas pieces",
+    "portion": "1 block (25 g)",
+    "carbs": 16
+  },
+  {
+    "food": "Speculoos paste",
+    "portion": "1 serving (20 g)",
+    "carbs": 11
+  },
+  {
+    "food": "Lean bacon, cooked",
+    "portion": "1 slice (75 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Fresh bacon, cooked",
+    "portion": "1 piece (75 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Marshmallow pig (spekkie)",
+    "portion": "1 piece (6 g)",
+    "carbs": 5
+  },
+  {
+    "food": "Layer cake (spekkoek)",
+    "portion": "1 slice (65 g)",
+    "carbs": 17
+  },
+  {
+    "food": "French/string beans – cooked",
+    "portion": "1 serving spoon (40 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Split peas – dried",
+    "portion": "50 g",
+    "carbs": 22
+  },
+  {
+    "food": "Sports drink – AA High Energy",
+    "portion": "1 bottle (330 ml)",
+    "carbs": 54
+  },
+  {
+    "food": "Sports drink – AA Multi Nine",
+    "portion": "1 bottle (330 ml)",
+    "carbs": 43
+  },
+  {
+    "food": "Sports drink – AA isotonic",
+    "portion": "1 bottle (330 ml)",
+    "carbs": 19
+  },
+  {
+    "food": "Sports drink – Extran Energy",
+    "portion": "1 bottle (330 ml)",
+    "carbs": 49
+  },
+  {
+    "food": "Sports drink – Extran Energie",
+    "portion": "1 bottle (330 ml)",
+    "carbs": 23
+  },
+  {
+    "food": "Sprite",
+    "portion": "1 long drink glass (250 ml)",
+    "carbs": 25
+  },
+  {
+    "food": "Sprits biscuit – large",
+    "portion": "1 piece (25 g)",
+    "carbs": 15
+  },
+  {
+    "food": "Sprat, fried",
+    "portion": "1 piece (100 g)",
+    "carbs": 3
+  },
+  {
+    "food": "Brussels sprouts – cooked",
+    "portion": "1 serving spoon (70 g)",
+    "carbs": 4
+  },
+  {
+    "food": "Hotchpotch – kale",
+    "portion": "1 serving spoon (110 g)",
+    "carbs": 14
+  },
+  {
+    "food": "Hotchpotch – hutspot",
+    "portion": "1 serving spoon (110 g)",
+    "carbs": 11
+  },
+  {
+    "food": "Hotchpotch – raw endive",
+    "portion": "1 serving spoon (110 g)",
+    "carbs": 13
+  },
+  {
+    "food": "Hotchpotch – sauerkraut",
+    "portion": "1 serving spoon (110 g)",
+    "carbs": 11
+  },
+  {
+    "food": "Baguette",
+    "portion": "1 slice (10 g)",
+    "carbs": 5
+  },
+  {
+    "food": "Cough drop",
+    "portion": "1 piece (2 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Swiss cheese, grated",
+    "portion": "1 serving (15 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Treacle/dark syrup",
+    "portion": "1 tablespoon (15 g)",
+    "carbs": 11
+  },
+  {
+    "food": "Syrup waffle biscuit",
+    "portion": "1 piece (30 g)",
+    "carbs": 21
+  },
+  {
+    "food": "Stroopwafel (large)",
+    "portion": "1 piece (40 g)",
+    "carbs": 19
+  },
+  {
+    "food": "Trail mix (studentenhaver)",
+    "portion": "1 tablespoon (20 g)",
+    "carbs": 8
+  },
+  {
+    "food": "Chuck steak",
+    "portion": "1 piece (60 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Sugar, all types – cube",
+    "portion": "1 cube (4 g)",
+    "carbs": 4
+  },
+  {
+    "food": "Sugar, all types – sachet",
+    "portion": "1 sachet (5 g)",
+    "carbs": 5
+  },
+  {
+    "food": "Sugar bread",
+    "portion": "1 slice (45 g)",
+    "carbs": 27
+  },
+  {
+    "food": "Sultana (Verkade®) – various",
+    "portion": "1 piece (13 g)",
+    "carbs": 10
+  },
+  {
+    "food": "Sushi",
+    "portion": "1 piece (50 g)",
+    "carbs": 15
+  },
+  {
+    "food": "Switch nuts",
+    "portion": "1 piece (35 g)",
+    "carbs": 23
+  },
+  {
+    "food": "Taai taai (Dutch spiced cake)",
+    "portion": "1 piece (20 g)",
+    "carbs": 12
+  },
+  {
+    "food": "Taco shell",
+    "portion": "1 piece (10 g)",
+    "carbs": 5
+  },
+  {
+    "food": "Tagliatelle",
+    "portion": "1 serving spoon (50 g)",
+    "carbs": 14
+  },
+  {
+    "food": "Tahini (sesame paste)",
+    "portion": "1 tablespoon (15 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Tofu",
+    "portion": "1 slice (75 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Taro root – raw",
+    "portion": "1 tablespoon (45 g)",
+    "carbs": 12
+  },
+  {
+    "food": "Taro root – cooked",
+    "portion": "1 serving spoon (45 g)",
+    "carbs": 10
+  },
+  {
+    "food": "Taksi (soda)",
+    "portion": "1 long drink glass (250 ml)",
+    "carbs": 27
+  },
+  {
+    "food": "Taksi – no added sugar",
+    "portion": "1 long drink glass (250 ml)",
+    "carbs": 6
+  },
+  {
+    "food": "Taksi – light",
+    "portion": "1 long drink glass (250 ml)",
+    "carbs": 20
+  },
+  {
+    "food": "Tamari sauce",
+    "portion": "1 teaspoon (5 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Tangerine",
+    "portion": "1 piece (70 g)",
+    "carbs": 6
+  },
+  {
+    "food": "Olive tapenade on toast",
+    "portion": "1 toast (10 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Tomato tapenade on toast",
+    "portion": "1 toast (10 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Tapioca",
+    "portion": "1 bowl (150 g)",
+    "carbs": 120
+  },
+  {
+    "food": "Tartaar (steak tartare)",
+    "portion": "1 piece (70 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Tarly – uncooked",
+    "portion": "50 g",
+    "carbs": 35
+  },
+  {
+    "food": "Wheat germ",
+    "portion": "1 tablespoon (6 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Wheat bran",
+    "portion": "1 tablespoon (5 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Bean sprouts",
+    "portion": "1 serving spoon (45 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Tempeh",
+    "portion": "1 slice (75 g)",
+    "carbs": 4
+  },
+  {
+    "food": "Tea with milk and sugar",
+    "portion": "1 cup (150 ml)",
+    "carbs": 6
+  },
+  {
+    "food": "Tea with milk, no sugar",
+    "portion": "1 cup (150 ml)",
+    "carbs": 0
+  },
+  {
+    "food": "Tic Tac",
+    "portion": "2 pieces (1 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Tilapia, fried",
+    "portion": "1 portion (120 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Tilapia, boiled",
+    "portion": "1 portion (120 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Tiramisu",
+    "portion": "1 portion (115 g)",
+    "carbs": 41
+  },
+  {
+    "food": "Tjap tjoi (no rice)",
+    "portion": "1 serving spoon (50 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Toffee",
+    "portion": "1 piece (5 g)",
+    "carbs": 3
+  },
+  {
+    "food": "Tomato (canned)",
+    "portion": "1 piece (70 g)",
+    "carbs": 3
+  },
+  {
+    "food": "Tomato – cooked",
+    "portion": "1 piece (70 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Cherry tomato – raw",
+    "portion": "1 piece (10 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Tomato – raw",
+    "portion": "1 piece (70 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Tomato-vegetable juice",
+    "portion": "1 glass (200 ml)",
+    "carbs": 8
+  },
+  {
+    "food": "Tomato ketchup",
+    "portion": "1 sauce spoon (25 ml)",
+    "carbs": 5
+  },
+  {
+    "food": "Tomato paste, concentrated (canned)",
+    "portion": "1 tablespoon (20 g)",
+    "carbs": 4
+  },
+  {
+    "food": "Tomato juice",
+    "portion": "1 glass (200 ml)",
+    "carbs": 7
+  },
+  {
+    "food": "Tompoes (Dutch cream slice)",
+    "portion": "1 piece (100 g)",
+    "carbs": 37
+  },
+  {
+    "food": "Sole – fried",
+    "portion": "1 portion (120 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Sole – boiled",
+    "portion": "1 portion (120 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Tonic",
+    "portion": "1 glass (200 ml)",
+    "carbs": 18
+  },
+  {
+    "food": "Tuna in oil – canned",
+    "portion": "1 serving (10 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Tuna in water – canned",
+    "portion": "1 serving (10 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Topping – whipped with sugar",
+    "portion": "1 tablespoon (10 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Tortellini, ready-made",
+    "portion": "1 portion (250 g)",
+    "carbs": 35
+  },
+  {
+    "food": "Tortellini with cheese, cooked",
+    "portion": "1 portion (250 g)",
+    "carbs": 60
+  },
+  {
+    "food": "Tortellini with meat, cooked",
+    "portion": "1 portion (250 g)",
+    "carbs": 59
+  },
+  {
+    "food": "Tortilla (unfilled)",
+    "portion": "1 piece (60 g)",
+    "carbs": 32
+  },
+  {
+    "food": "Tortilla – filled with cheese",
+    "portion": "1 piece (110 g)",
+    "carbs": 19
+  },
+  {
+    "food": "Tortilla chips",
+    "portion": "1 handful (15 g)",
+    "carbs": 9
+  },
+  {
+    "food": "Shrimp paste (trassi)",
+    "portion": "1 teaspoon (5 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Broad beans – cooked",
+    "portion": "1 serving spoon (50 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Turkish bread",
+    "portion": "1 slice (30 g)",
+    "carbs": 15
+  },
+  {
+    "food": "Tulumba tatliçi (Turkish sweet)",
+    "portion": "1 piece (50 g)",
+    "carbs": 27
+  },
+  {
+    "food": "Türlü (Turkish vegetable stew with meat)",
+    "portion": "1 portion (345 g)",
+    "carbs": 24
+  },
+  {
+    "food": "Mixed dried fruit (Tutti-Frutti)",
+    "portion": "1 bowl (80 g)",
+    "carbs": 47
+  },
+  {
+    "food": "Mixed fruit, soaked (Tutti-Frutti)",
+    "portion": "1 bowl (160 g)",
+    "carbs": 35
+  },
+  {
+    "food": "Twix®",
+    "portion": "1 finger (30 g)",
+    "carbs": 21
+  },
+  {
+    "food": "Ugli fruit",
+    "portion": "1 piece (260 g)",
+    "carbs": 22
+  },
+  {
+    "food": "Spring onion, raw",
+    "portion": "1 piece (40 g)",
+    "carbs": 3
+  },
+  {
+    "food": "Fried onions",
+    "portion": "1 tablespoon (5 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Onions, raw",
+    "portion": "1 tablespoon (20 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Umer yoghurt",
+    "portion": "1 bowl (150 ml)",
+    "carbs": 5
+  },
+  {
+    "food": "Valess® – breaded, raw",
+    "portion": "1 piece (80 g)",
+    "carbs": 10
+  },
+  {
+    "food": "Valess® – filled fillet with cheese, raw",
+    "portion": "1 piece (100 g)",
+    "carbs": 13
+  },
+  {
+    "food": "Valess® – filled fillet, raw",
+    "portion": "1 piece (100 g)",
+    "carbs": 17
+  },
+  {
+    "food": "Pork fillet",
+    "portion": "1 piece (70 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Pork fricandeau",
+    "portion": "1 piece (75 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Pork tenderloin",
+    "portion": "1 piece (70 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Pork liver, fried",
+    "portion": "1 portion (75 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Pork oyster steak",
+    "portion": "1 portion (70 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Pork shoulder steak",
+    "portion": "1 piece (70 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Vegetarian meatballs",
+    "portion": "1 piece (15 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Vegetarian burger – Tivall®, raw",
+    "portion": "1 piece (75 g)",
+    "carbs": 8
+  },
+  {
+    "food": "Vegetarian vegetable disc",
+    "portion": "1 piece (75 g)",
+    "carbs": 5
+  },
+  {
+    "food": "Vegetarian kebab",
+    "portion": "1 piece (40 g)",
+    "carbs": 3
+  },
+  {
+    "food": "Vegetarian crumbled mince",
+    "portion": "1 portion (100 g)",
+    "carbs": 7
+  },
+  {
+    "food": "Vegetarian schnitzel – goodbite",
+    "portion": "1 piece (100 g)",
+    "carbs": 14
+  },
+  {
+    "food": "Vietnamese spring roll",
+    "portion": "1 piece (50 g)",
+    "carbs": 9
+  },
+  {
+    "food": "Dried figs",
+    "portion": "1 piece (20 g)",
+    "carbs": 11
+  },
+  {
+    "food": "Fresh figs",
+    "portion": "1 piece (50 g)",
+    "carbs": 10
+  },
+  {
+    "food": "Fish – raw lean",
+    "portion": "1 portion (100 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Fish – raw medium fat",
+    "portion": "1 portion (100 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Fish – raw fat",
+    "portion": "1 portion (100 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Fish burger – fried",
+    "portion": "1 piece (45 g)",
+    "carbs": 6
+  },
+  {
+    "food": "Fish fingers – fried",
+    "portion": "1 piece (25 g)",
+    "carbs": 4
+  },
+  {
+    "food": "Custard – chocolate, skimmed",
+    "portion": "1 bowl (150 ml)",
+    "carbs": 23
+  },
+  {
+    "food": "Custard – chocolate, full-fat",
+    "portion": "1 bowl (150 ml)",
+    "carbs": 22
+  },
+  {
+    "food": "Custard – semi, with sweetener",
+    "portion": "1 bowl (150 ml)",
+    "carbs": 12
+  },
+  {
+    "food": "Custard – Optimel® (0% fat)",
+    "portion": "1 bowl (150 ml)",
+    "carbs": 13
+  },
+  {
+    "food": "Custard – vanilla, skimmed",
+    "portion": "1 bowl (150 ml)",
+    "carbs": 20
+  },
+  {
+    "food": "Custard – vanilla, full-fat",
+    "portion": "1 bowl (150 ml)",
+    "carbs": 20
+  },
+  {
+    "food": "Vlaai – crumble",
+    "portion": "1 slice (110 g)",
+    "carbs": 37
+  },
+  {
+    "food": "Vlaai – crumble, apple",
+    "portion": "1 slice (135 g)",
+    "carbs": 62
+  },
+  {
+    "food": "Vlaai – rice",
+    "portion": "1 slice (85 g)",
+    "carbs": 29
+  },
+  {
+    "food": "Vlaai – fruit",
+    "portion": "1 slice (85 g)",
+    "carbs": 35
+  },
+  {
+    "food": "Vlammetjes (spicy snack)",
+    "portion": "1 piece (20 g)",
+    "carbs": 3
+  },
+  {
+    "food": "Meat – &lt;5g fat, raw",
+    "portion": "1 portion (100 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Meat – &gt;5g fat, raw",
+    "portion": "1 portion (100 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Meat – breaded",
+    "portion": "1 piece (100 g)",
+    "carbs": 5
+  },
+  {
+    "food": "Cold cuts – average fat",
+    "portion": "1 serving (15 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Cold cuts – lean",
+    "portion": "1 serving (15 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Cold cuts – fatty",
+    "portion": "1 serving (15 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Cold cuts – very fatty",
+    "portion": "1 serving (15 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Chocolate flakes",
+    "portion": "1 serving (15 g)",
+    "carbs": 11
+  },
+  {
+    "food": "Fruit in own juice (can/jar)",
+    "portion": "1 bowl (125 g)",
+    "carbs": 13
+  },
+  {
+    "food": "Fruit in syrup (can/jar)",
+    "portion": "1 bowl (125 g)",
+    "carbs": 19
+  },
+  {
+    "food": "Fruit in water (can/jar)",
+    "portion": "1 bowl (125 g)",
+    "carbs": 10
+  },
+  {
+    "food": "Fruit dessert sauce",
+    "portion": "1 sauce spoon (25 ml)",
+    "carbs": 14
+  },
+  {
+    "food": "Fruit drink – second-press",
+    "portion": "1 glass (150 ml)",
+    "carbs": 19
+  },
+  {
+    "food": "Fruit sprinkles",
+    "portion": "1 serving (15 g)",
+    "carbs": 15
+  },
+  {
+    "food": "Fruit cookie",
+    "portion": "1 piece (10 g)",
+    "carbs": 8
+  },
+  {
+    "food": "Fruit nectar with sweetener (e.g. Punica®)",
+    "portion": "1 glass (200 ml)",
+    "carbs": 9
+  },
+  {
+    "food": "Fruit pie (vlaai)",
+    "portion": "1 slice (85 g)",
+    "carbs": 35
+  },
+  {
+    "food": "Liège waffle",
+    "portion": "1 piece (50 g)",
+    "carbs": 29
+  },
+  {
+    "food": "Wake Up!, breakfast drink (powder)",
+    "portion": "1 sachet (25 g)",
+    "carbs": 17
+  },
+  {
+    "food": "Walnuts",
+    "portion": "1 piece (7 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Watergruel",
+    "portion": "1 bowl (150 g)",
+    "carbs": 26
+  },
+  {
+    "food": "Weetabix",
+    "portion": "1 portion (200 g)",
+    "carbs": 33
+  },
+  {
+    "food": "Wickey®",
+    "portion": "1 carton (200 g)",
+    "carbs": 20
+  },
+  {
+    "food": "Wickey – light",
+    "portion": "1 carton (200 g)",
+    "carbs": 10
+  },
+  {
+    "food": "Wiener schnitzel",
+    "portion": "1 piece (100 g)",
+    "carbs": 6
+  },
+  {
+    "food": "Wine gums",
+    "portion": "1 piece (5 g)",
+    "carbs": 4
+  },
+  {
+    "food": "Wine gums with liquorice",
+    "portion": "1 piece (3 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Chicory – cooked",
+    "portion": "1 serving spoon (75 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Chicory – raw",
+    "portion": "1 bowl (70 g)",
+    "carbs": 2
+  },
+  {
+    "food": "White cabbage – cooked",
+    "portion": "1 serving spoon (45 g)",
+    "carbs": 1
+  },
+  {
+    "food": "White cabbage – raw",
+    "portion": "1 bowl (50 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Wokkels (crisps)",
+    "portion": "1 bag (30 g)",
+    "carbs": 20
+  },
+  {
+    "food": "Black pudding",
+    "portion": "1 slice (100 g)",
+    "carbs": 10
+  },
+  {
+    "food": "Sausage – all types",
+    "portion": "1 serving (15 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Beef smoked sausage",
+    "portion": "1 piece (100 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Salam sausage (Turkish dry sausage)",
+    "portion": "1 slice (15 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Sausage roll",
+    "portion": "1 piece (75 g)",
+    "carbs": 26
+  },
+  {
+    "food": "Carrots – cooked",
+    "portion": "1 serving spoon (55 g)",
+    "carbs": 3
+  },
+  {
+    "food": "Carrots – raw",
+    "portion": "1 bowl (70 g)",
+    "carbs": 4
+  },
+  {
+    "food": "Carrot juice",
+    "portion": "1 glass (200 ml)",
+    "carbs": 13
+  },
+  {
+    "food": "Wrap",
+    "portion": "1 piece (60 g)",
+    "carbs": 32
+  },
+  {
+    "food": "Yakult®",
+    "portion": "1 bottle (65 ml)",
+    "carbs": 10
+  },
+  {
+    "food": "Yakult light®",
+    "portion": "1 bottle (65 ml)",
+    "carbs": 7
+  },
+  {
+    "food": "Yoghurt – biogarde, semi-skimmed",
+    "portion": "1 bowl (150 ml)",
+    "carbs": 6
+  },
+  {
+    "food": "Yoghurt – Bulgarian, skimmed",
+    "portion": "1 bowl (150 ml)",
+    "carbs": 9
+  },
+  {
+    "food": "Yoghurt – Bulgarian, full-fat",
+    "portion": "1 bowl (150 ml)",
+    "carbs": 9
+  },
+  {
+    "food": "Yoghurt – semi-skimmed",
+    "portion": "1 bowl (150 ml)",
+    "carbs": 6
+  },
+  {
+    "food": "Yoghurt – skimmed",
+    "portion": "1 bowl (150 ml)",
+    "carbs": 6
+  },
+  {
+    "food": "Yoghurt – Optimel®",
+    "portion": "1 bowl (150 ml)",
+    "carbs": 8
+  },
+  {
+    "food": "Yoghurt – cream, with fruit",
+    "portion": "1 bowl (150 ml)",
+    "carbs": 23
+  },
+  {
+    "food": "Yoghurt – cream, Greek",
+    "portion": "1 pot (150 ml)",
+    "carbs": 8
+  },
+  {
+    "food": "Yoghurt – soy, Alpro®",
+    "portion": "1 bowl (125 ml)",
+    "carbs": 10
+  },
+  {
+    "food": "Yoghurt – vanilla, semi-skimmed",
+    "portion": "1 bowl (150 ml)",
+    "carbs": 20
+  },
+  {
+    "food": "Yoghurt – full-fat",
+    "portion": "1 bowl (150 ml)",
+    "carbs": 5
+  },
+  {
+    "food": "Yoghurt – full-fat, with fruit",
+    "portion": "1 bowl (150 ml)",
+    "carbs": 21
+  },
+  {
+    "food": "Drinking yoghurt (e.g. Yoki®)",
+    "portion": "1 mug (250 ml)",
+    "carbs": 22
+  },
+  {
+    "food": "Drinking yoghurt with sweetener",
+    "portion": "1 mug (250 ml)",
+    "carbs": 10
+  },
+  {
+    "food": "Yogonnaise (yoghurt-based mayo)",
+    "portion": "1 sauce spoon (25 g)",
+    "carbs": 3
+  },
+  {
+    "food": "Salmon – canned on toast",
+    "portion": "1 toast (15 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Salmon – grilled",
+    "portion": "1 fillet (105 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Salmon – boiled",
+    "portion": "1 fillet (120 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Salmon – smoked on toast",
+    "portion": "1 toast (10 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Shortbread biscuit",
+    "portion": "1 piece (50 g)",
+    "carbs": 30
+  },
+  {
+    "food": "Wheat bran",
+    "portion": "1 tablespoon (5 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Silverskin onions, sweet &amp; sour",
+    "portion": "5 pieces (10 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Brown rice – cooked",
+    "portion": "1 serving spoon (60 g)",
+    "carbs": 16
+  },
+  {
+    "food": "Brown rice – uncooked",
+    "portion": "1 potato spoon",
+    "carbs": 36
+  },
+  {
+    "food": "Zoen (chocolate marshmallow)",
+    "portion": "1 piece (20 g)",
+    "carbs": 11
+  },
+  {
+    "food": "Sweet spread, average",
+    "portion": "1 serving (15 g)",
+    "carbs": 10
+  },
+  {
+    "food": "Sweetener (e.g. Canderel®)",
+    "portion": "½ teaspoon (1 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Sunflower seeds",
+    "portion": "1 tablespoon (15 g)",
+    "carbs": 2
+  },
+  {
+    "food": "Savoury biscuit",
+    "portion": "1 piece (10 g)",
+    "carbs": 4
+  },
+  {
+    "food": "Savoury sticks",
+    "portion": "10 pieces (10 g)",
+    "carbs": 7
+  },
+  {
+    "food": "Dairy spread, various flavours",
+    "portion": "1 serving (15 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Sour cream",
+    "portion": "1 tablespoon (20 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Head cheese (zure zult)",
+    "portion": "1 serving (20 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Sauerkraut",
+    "portion": "1 serving spoon (60 g)",
+    "carbs": 1
+  },
+  {
+    "food": "Acid drop/sour sweet",
+    "portion": "1 piece (5 g)",
+    "carbs": 5
+  },
+  {
+    "food": "Acid drop/sour sweet, sugar-free",
+    "portion": "1 piece (5 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Blackcurrants",
+    "portion": "1 bowl (100 g)",
+    "carbs": 8
+  },
+  {
+    "food": "Swiss grated cheese on bread",
+    "portion": "1 slice (2 g)",
+    "carbs": 0
+  },
+  {
+    "food": "Advocaat",
+    "portion": "1 port glass (50 ml)",
+    "carbs": 12
+  },
+  {
+    "food": "Bailey's",
+    "portion": "1 shot glass (35 ml)",
+    "carbs": 8
+  },
+  {
+    "food": "Blackcurrant gin liqueur",
+    "portion": "1 shot glass (35 ml)",
+    "carbs": 6
+  },
+  {
+    "food": "Beer – light",
+    "portion": "1 beer glass (200 ml)",
+    "carbs": 9
+  },
+  {
+    "food": "Beer – non-alcoholic",
+    "portion": "1 beer glass (200 ml)",
+    "carbs": 12
+  },
+  {
+    "food": "Beer – dark brown",
+    "portion": "1 beer glass (200 ml)",
+    "carbs": 11
+  },
+  {
+    "food": "Beer – lager",
+    "portion": "1 beer glass (200 ml)",
+    "carbs": 6
+  },
+  {
+    "food": "Beer – wheat",
+    "portion": "1 beer glass (200 ml)",
+    "carbs": 6
+  },
+  {
+    "food": "Beer – strong &gt;7% alc.",
+    "portion": "1 beer glass (200 ml)",
+    "carbs": 8
+  },
+  {
+    "food": "Brandy",
+    "portion": "1 shot glass (35 ml)",
+    "carbs": 0
+  },
+  {
+    "food": "Campari",
+    "portion": "1 shot glass (35 ml)",
+    "carbs": 4
+  },
+  {
+    "food": "Lemon gin",
+    "portion": "1 shot glass (35 ml)",
+    "carbs": 1
+  },
+  {
+    "food": "Cognac",
+    "portion": "1 shot glass (35 ml)",
+    "carbs": 0
+  },
+  {
+    "food": "Cointreau",
+    "portion": "1 glass (35 ml)",
+    "carbs": 10
+  },
+  {
+    "food": "Crème de cacao",
+    "portion": "1 glass (35 ml)",
+    "carbs": 3
+  },
+  {
+    "food": "Crème de menthe",
+    "portion": "1 glass (35 ml)",
+    "carbs": 10
+  },
+  {
+    "food": "Curaçao",
+    "portion": "1 glass (35 ml)",
+    "carbs": 3
+  },
+  {
+    "food": "Gin",
+    "portion": "1 shot glass (35 ml)",
+    "carbs": 0
+  },
+  {
+    "food": "Mulled wine (Glühwein)",
+    "portion": "1 glass (100 ml)",
+    "carbs": 14
+  },
+  {
+    "food": "Grand Marnier",
+    "portion": "1 glass (35 ml)",
+    "carbs": 10
+  },
+  {
+    "food": "Jägermeister",
+    "portion": "1 shot glass (35 ml)",
+    "carbs": 5
+  },
+  {
+    "food": "Dutch gin (young/old)",
+    "portion": "1 shot glass (35 ml)",
+    "carbs": 0
+  },
+  {
+    "food": "Liqueur",
+    "portion": "1 shot glass (35 ml)",
+    "carbs": 10
+  },
+  {
+    "food": "Piña Colada",
+    "portion": "1 glass (35 ml)",
+    "carbs": 14
+  },
+  {
+    "food": "Port",
+    "portion": "1 port glass (50 ml)",
+    "carbs": 7
+  },
+  {
+    "food": "Rum",
+    "portion": "1 glass (35 ml)",
+    "carbs": 0
+  },
+  {
+    "food": "Rum &amp; cola",
+    "portion": "1 long drink glass (250 ml)",
+    "carbs": 22
+  },
+  {
+    "food": "Sherry",
+    "portion": "1 sherry glass (50 ml)",
+    "carbs": 2
+  },
+  {
+    "food": "Vermouth",
+    "portion": "1 vermouth glass (50 ml)",
+    "carbs": 8
+  },
+  {
+    "food": "Vieux (aged Dutch gin)",
+    "portion": "1 shot glass (35 ml)",
+    "carbs": 0
+  },
+  {
+    "food": "Whisky",
+    "portion": "1 shot glass (35 ml)",
+    "carbs": 0
+  },
+  {
+    "food": "Wine – red",
+    "portion": "1 glass (150 ml)",
+    "carbs": 5
+  },
+  {
+    "food": "Wine – rosé",
+    "portion": "1 glass (150 ml)",
+    "carbs": 4
+  },
+  {
+    "food": "Wine – white, dry",
+    "portion": "1 glass (150 ml)",
+    "carbs": 1
+  },
+  {
+    "food": "Wine – white, sweet",
+    "portion": "1 glass (150 ml)",
+    "carbs": 9
+  },
+  {
+    "food": "Vodka",
+    "portion": "1 shot glass (35 ml)",
+    "carbs": 0
+  }
+]
