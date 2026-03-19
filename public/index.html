@@ -608,13 +608,34 @@
     // Camera / Image handling
     let currentImageBase64 = null;
 
+    // Compress image to max 800px and JPEG 0.7 quality to save API tokens
+    function compressImage(dataUrl) {
+      return new Promise((resolve) => {
+        const img = new Image();
+        img.onload = () => {
+          const MAX = 800;
+          let w = img.width, h = img.height;
+          if (w > MAX || h > MAX) {
+            if (w > h) { h = Math.round(h * MAX / w); w = MAX; }
+            else { w = Math.round(w * MAX / h); h = MAX; }
+          }
+          const canvas = document.createElement('canvas');
+          canvas.width = w;
+          canvas.height = h;
+          canvas.getContext('2d').drawImage(img, 0, 0, w, h);
+          resolve(canvas.toDataURL('image/jpeg', 0.7));
+        };
+        img.src = dataUrl;
+      });
+    }
+
     function handleImageSelected(event) {
       const file = event.target.files[0];
       if (!file) return;
 
       const reader = new FileReader();
-      reader.onload = (e) => {
-        currentImageBase64 = e.target.result;
+      reader.onload = async (e) => {
+        currentImageBase64 = await compressImage(e.target.result);
         document.getElementById('preview-img').src = currentImageBase64;
         document.getElementById('preview-img').style.display = 'block';
         document.getElementById('capture-area').style.display = 'none';

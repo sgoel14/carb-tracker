@@ -60,8 +60,8 @@ IMPORTANT: Return ONLY the JSON array, no other text.`;
       for (let attempt = 0; attempt < 3; attempt++) {
         try {
           if (attempt > 0) {
-            // Exponential backoff: 2s, 4s
-            await new Promise(r => setTimeout(r, 2000 * Math.pow(2, attempt - 1)));
+            // Exponential backoff: 3s, 9s
+            await new Promise(r => setTimeout(r, 3000 * Math.pow(3, attempt - 1)));
           }
           const model = genAI.getGenerativeModel({ model: modelName });
           const result = await model.generateContent([prompt, imageData]);
