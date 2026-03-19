@@ -26,7 +26,6 @@ app.post('/api/analyze', async (req, res) => {
 
   try {
     const genAI = new GoogleGenerativeAI(apiKey);
-    const model = genAI.getGenerativeModel({ model: 'gemini-2.0-flash-lite' });
 
     // Remove data URL prefix if present
     const base64Data = image.replace(/^data:image\/\w+;base64,/, '');
@@ -46,17 +45,49 @@ If you cannot identify any food, return an empty array: []
 
 IMPORTANT: Return ONLY the JSON array, no other text.`;
 
-    const result = await model.generateContent([
-      prompt,
-      {
-        inlineData: {
-          data: base64Data,
-          mimeType: mimeType,
-        },
+    const imageData = {
+      inlineData: {
+        data: base64Data,
+        mimeType: mimeType,
       },
-    ]);
+    };
 
-    const responseText = result.response.text().trim();
+    // Try models in order with retry + backoff
+    const models = ['gemini-2.0-flash-lite', 'gemini-2.0-flash', 'gemini-1.5-flash'];
+    let lastError = null;
+
+    for (const modelName of models) {
+      for (let attempt = 0; attempt < 3; attempt++) {
+        try {
+          if (attempt > 0) {
+            // Exponential backoff: 2s, 4s
+            await new Promise(r => setTimeout(r, 2000 * Math.pow(2, attempt - 1)));
+          }
+          const model = genAI.getGenerativeModel({ model: modelName });
+          const result = await model.generateContent([prompt, imageData]);
+          var responseText = result.response.text().trim();
+          // Success — break out of both loops
+          lastError = null;
+          break;
+        } catch (err) {
+          lastError = err;
+          const is429 = err.message && err.message.includes('429');
+          if (!is429) break; // non-rate-limit error, try next model
+        }
+      }
+      if (!lastError) break; // success
+    }
+
+    if (lastError) {
+      const is429 = lastError.message && lastError.message.includes('429');
+      if (is429) {
+        return res.status(429).json({
+          error: 'rate_limit',
+          message: 'Gemini API rate limit reached. Please wait a moment and try again.',
+        });
+      }
+      throw lastError;
+    }
     // Extract JSON from response (handle markdown code blocks)
     let jsonStr = responseText;
     const codeBlockMatch = responseText.match(/```(?:json)?\s*([\s\S]*?)```/);

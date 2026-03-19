@@ -637,17 +637,33 @@
         const data = await resp.json();
 
         if (data.error) {
-          alert(data.error);
           document.getElementById('loading').classList.remove('active');
+          if (data.error === 'rate_limit') {
+            showRetryMessage(data.message);
+          } else {
+            showRetryMessage(data.error || data.message || 'Analysis failed');
+          }
           return;
         }
 
         renderResults(data.matches);
       } catch (err) {
-        alert('Failed to analyze image. Please try again.');
+        showRetryMessage('Network error. Please check your connection and try again.');
       }
 
       document.getElementById('loading').classList.remove('active');
+    }
+
+    function showRetryMessage(message) {
+      const area = document.getElementById('results-area');
+      area.style.display = 'block';
+      area.innerHTML = `
+        <div class="result-item" style="text-align:center;">
+          <div style="font-size:36px;margin-bottom:12px;">&#9888;&#65039;</div>
+          <div class="food-identified" style="margin-bottom:8px;">${message}</div>
+          <div class="match-info" style="margin-bottom:16px;">The free Gemini API has limited requests per minute. Wait a few seconds and retry, or use the Search button to add food manually.</div>
+          <button class="btn btn-primary" style="flex:none;width:100%;" onclick="analyzeImage()">Retry</button>
+        </div>`;
     }
 
     function renderResults(matches) {
