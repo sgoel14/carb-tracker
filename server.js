@@ -53,7 +53,7 @@ IMPORTANT: Return ONLY the JSON array, no other text.`;
     };
 
     // Try models in order with retry + backoff
-    const models = ['gemini-2.0-flash-lite', 'gemini-2.0-flash', 'gemini-1.5-flash'];
+    const models = ['gemini-2.0-flash-lite', 'gemini-2.0-flash'];
     let lastError = null;
 
     for (const modelName of models) {
